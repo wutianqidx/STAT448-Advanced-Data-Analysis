@@ -1,0 +1,268 @@
+                                         Candidates swinging from other parties                                        1
+                                                                                  09:45 Tuesday, December 15, 2026
+
+            can_                     can_       can_
+     Obs    off     can_nam         off_sta    status          ind_con    party    swingstate    contributiongroup
+
+       4     H      Candidate 58      MI         O       $3,552,823.26     OTH          1              high
+       9     H      Candidate 28      MI         O       $2,534,504.03     OTH          1              high
+      12     S      Candidate 18      FL         O       $1,925,156.84     OTH          1              high
+      15     H      Candidate 24      OH         O       $1,684,609.66     OTH          1              high
+      20     S      Candidate 3       OH         I         $916,893.77     OTH          1              mid
+      29     S      Candidate 11      PA         I         $625,443.95     OTH          1              mid
+      34     H      Candidate 30      FL         I         $464,289.77     OTH          1              mid
+      36     S      Candidate 42      MI         O         $440,372.78     OTH          1              mid
+      38     H      Candidate 46      MI         O         $389,028.01     OTH          1              mid
+      41     H      Candidate 2       CO         O         $367,203.32     OTH          1              mid
+      43     H      Candidate 22      PA         C         $230,979.99     OTH          1              low
+      46     H      Candidate 14      IA         I         $207,867.46     OTH          1              low
+
+
+                            Bar plot of the contributions group among the candidate’s status                           2
+                                                                                  09:45 Tuesday, December 15, 2026
+
+                                                   The FREQ Procedure
+
+                                             Table of swingstate by can_off
+
+                                          swingstate     can_off
+
+                                          Frequency|
+                                          Expected |
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |H       |S       |  Total
+                                          ---------+--------+--------+
+                                                 0 |     16 |     11 |     27
+                                                   |  17.55 |   9.45 |
+                                                   |  26.67 |  18.33 |  45.00
+                                                   |  59.26 |  40.74 |
+                                                   |  41.03 |  52.38 |
+                                          ---------+--------+--------+
+                                                 1 |     23 |     10 |     33
+                                                   |  21.45 |  11.55 |
+                                                   |  38.33 |  16.67 |  55.00
+                                                   |  69.70 |  30.30 |
+                                                   |  58.97 |  47.62 |
+                                          ---------+--------+--------+
+                                          Total          39       21       60
+                                                      65.00    35.00   100.00
+
+                                     Statistics for Table of swingstate by can_off
+
+                                                Column 1 Risk Estimates
+
+                                                           (Asymptotic) 95%         (Exact) 95%
+                                       Risk        ASE     Confidence Limits     Confidence Limits
+                     -----------------------------------------------------------------------------
+                     Row 1           0.5926     0.0946     0.4073     0.7779     0.3880     0.7761
+                     Row 2           0.6970     0.0800     0.5402     0.8538     0.5129     0.8441
+                     Total           0.6500     0.0616     0.5293     0.7707     0.5160     0.7687
+                     Difference     -0.1044     0.1239    -0.3471     0.1384
+
+                                             Difference is (Row 1 - Row 2)
+
+                                                Column 2 Risk Estimates
+
+                                                           (Asymptotic) 95%         (Exact) 95%
+                                       Risk        ASE     Confidence Limits     Confidence Limits
+                     -----------------------------------------------------------------------------
+                     Row 1           0.4074     0.0946     0.2221     0.5927     0.2239     0.6120
+                     Row 2           0.3030     0.0800     0.1462     0.4598     0.1559     0.4871
+                     Total           0.3500     0.0616     0.2293     0.4707     0.2313     0.4840
+                     Difference      0.1044     0.1239    -0.1384     0.3471
+
+                                             Difference is (Row 1 - Row 2)
+
+                                                    Sample Size = 60
+
+
+                            Bar plot of the contributions group among the candidate’s status                           3
+                                                                                  09:45 Tuesday, December 15, 2026
+
+                                                   The FREQ Procedure
+
+                                             Table of swingstate by can_off
+
+                                          swingstate     can_off
+
+                                          Frequency|
+                                          Expected |
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |H       |S       |  Total
+                                          ---------+--------+--------+
+                                                 0 |     16 |     11 |     27
+                                                   |  17.55 |   9.45 |
+                                                   |  26.67 |  18.33 |  45.00
+                                                   |  59.26 |  40.74 |
+                                                   |  41.03 |  52.38 |
+                                          ---------+--------+--------+
+                                                 1 |     23 |     10 |     33
+                                                   |  21.45 |  11.55 |
+                                                   |  38.33 |  16.67 |  55.00
+                                                   |  69.70 |  30.30 |
+                                                   |  58.97 |  47.62 |
+                                          ---------+--------+--------+
+                                          Total          39       21       60
+                                                      65.00    35.00   100.00
+
+                                     Statistics for Table of swingstate by can_off
+
+                                          Confidence Limits for the Odds Ratio
+
+                                                  Odds Ratio = 0.6324
+
+                                  Type                          95% Confidence Limits
+                                  Wald                              0.2174     1.8399
+
+                                                    Sample Size = 60
+
+
+                            Bar plot of the contributions group among the candidate’s status                           4
+                                                                                  09:45 Tuesday, December 15, 2026
+
+                                                   The FREQ Procedure
+
+                                             Table of swingstate by can_off
+
+                                          swingstate     can_off
+
+                                          Frequency|
+                                          Expected |
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |H       |S       |  Total
+                                          ---------+--------+--------+
+                                                 0 |     16 |     11 |     27
+                                                   |  17.55 |   9.45 |
+                                                   |  26.67 |  18.33 |  45.00
+                                                   |  59.26 |  40.74 |
+                                                   |  41.03 |  52.38 |
+                                          ---------+--------+--------+
+                                                 1 |     23 |     10 |     33
+                                                   |  21.45 |  11.55 |
+                                                   |  38.33 |  16.67 |  55.00
+                                                   |  69.70 |  30.30 |
+                                                   |  58.97 |  47.62 |
+                                          ---------+--------+--------+
+                                          Total          39       21       60
+                                                      65.00    35.00   100.00
+
+                                     Statistics for Table of swingstate by can_off
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      0.7111    0.3991
+                                 Likelihood Ratio Chi-Square    1      0.7099    0.3995
+                                 Continuity Adj. Chi-Square     1      0.3263    0.5678
+                                 Mantel-Haenszel Chi-Square     1      0.6993    0.4030
+                                 Phi Coefficient                      -0.1089
+                                 Contingency Coefficient               0.1082
+                                 Cramer's V                           -0.1089
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Cell (1,1) Frequency (F)        16
+                                           Left-sided Pr <= F          0.2836
+                                           Right-sided Pr >= F         0.8676
+
+                                           Table Probability (P)       0.1511
+                                           Two-sided Pr <= P           0.4279
+
+                                                    Sample Size = 60
+
+
+                            Bar plot of the contributions group among the candidate’s status                           5
+                                                                                  09:45 Tuesday, December 15, 2026
+
+                                                   The FREQ Procedure
+
+                                         Table of can_off by contributiongroup
+
+                                      can_off     contributiongroup
+
+                                      Frequency|
+                                      Expected |
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |high    |low     |mid     |  Total
+                                      ---------+--------+--------+--------+
+                                      H        |      9 |     13 |     17 |     39
+                                               |   10.4 |   11.7 |   16.9 |
+                                               |  15.00 |  21.67 |  28.33 |  65.00
+                                               |  23.08 |  33.33 |  43.59 |
+                                               |  56.25 |  72.22 |  65.38 |
+                                      ---------+--------+--------+--------+
+                                      S        |      7 |      5 |      9 |     21
+                                               |    5.6 |    6.3 |    9.1 |
+                                               |  11.67 |   8.33 |  15.00 |  35.00
+                                               |  33.33 |  23.81 |  42.86 |
+                                               |  43.75 |  27.78 |  34.62 |
+                                      ---------+--------+--------+--------+
+                                      Total          16       18       26       60
+                                                  26.67    30.00    43.33   100.00
+
+                                  Statistics for Table of can_off by contributiongroup
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     2      0.9529    0.6210
+                                 Likelihood Ratio Chi-Square    2      0.9515    0.6214
+                                 Mantel-Haenszel Chi-Square     1      0.2411    0.6234
+                                 Phi Coefficient                       0.1260
+                                 Contingency Coefficient               0.1250
+                                 Cramer's V                            0.1260
+
+                                                    Sample Size = 60
+
+
+                            Bar plot of the contributions group among the candidate’s status                           6
+                                                                                  09:45 Tuesday, December 15, 2026
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              can_off          2  H S     
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                              Dependent Variable: ind_con
+
+                  Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                  --------------------------------------------------------------------------------
+                  can_off                  1 965849088222.1409 965849088222.1409       0.76     0.3882
+                  Error                   58 74122514740189.6875 1277974392072.2361
+                  Corrected Total         59 75088363828411.8281
+
+                              R-Square: 0.0129  Root MSE: 1130475.2948  Mean: 1027141.9755
+
+
+                                   Level of                ---------ind_con---------
+                                   can_off               N         Mean      Std Dev
+
+                                   H                    39  934040.5446 1075008.6388
+                                   S                    21 1200044.6329 1228984.5188
+
+
+                                   Levene's Test for Homogeneity of ind_con Variance
+                                   ANOVA of Squared Deviations from Group Means
+
+       Source               DF   Sum of Squares      Mean Square   F Value     Pr > F
+       ------------------------------------------------------------------------------
+       can_off               1 1332728946524356410867712.0000 1332728946524356410867712.0000      0.32     0.5734
+       Error                58 241116907045721956224598016.0000 4157188052512447280447488.0000
+
+
+                                               Welch's ANOVA for ind_con
+
+                                  Source                     DF    F Value     Pr > F
+                                  --------------------------------------------------
+                                  can_off                1.0000       0.70     0.4093
+                                  Error                 36.6043
+
+

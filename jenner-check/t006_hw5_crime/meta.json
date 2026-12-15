@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_hw5_crime",
+  "source_file": "homework/HW5/HW5_twu38.sas",
+  "source_blob_sha": "101d802634bc89cdeae0ff4bb400df917b3f6223",
+  "source_commit": "b8b3869547ecd228363aa104f9b413e4a9e5be5d",
+  "notes": "HW5 crime 2012 (princomp, cluster, tree, means); CSV replaced by 32 inline mock rows, month filter kept"
+}

@@ -1,0 +1,470 @@
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.BKHOMESSMALL      Observations          40
+                         Member Type          DATA                   Variables             16
+                         Engine               PARQUET                Indexes               0
+                         Created              12/15/2026 09:46:41    Observation Length    240
+                         Last Modified        12/15/2026 09:46:41    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  24576
+Max Obs per Page    102
+Filename            /tmp/work/r_47b2c33a408841419b36e0d908f73a4b/work/1fb8d858-63a4-45de-a8f1-b8e60cd97e5a/bkhomessmall.
+                    parquet
+Release Created     1.5.141
+Host Created        LINUX
+Inode Number        11894119
+Access Permission   rw-r--r--
+File Size (bytes)   12916
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                  #    Variable               Type    Len    Format
+
+                                  3    ADDRESS                Char     45
+                                  2    BUILDING_CLASS         Char     45
+                                 11    BUILDING_CLASS_CODE    Char      8
+                                  6    COM_UNITS              Num       8
+                                  9    GROSS_SQ_FT            Num       8    COMMA5.
+                                  8    LAND_SQ_FT             Num       8    COMMA5.
+                                 15    MED_INCOME             Num       8    DOLLAR10.
+                                  1    NEIGHBORHOOD           Char     45
+                                 16    REQ_LEASE_INCOME       Num       8    DOLLAR10.
+                                  5    RES_UNITS              Num       8
+                                 14    SAFE_RANK              Num       8
+                                 13    SALE_DATE              Num       8    MMDDYY10.
+                                 12    SALE_PRICE             Num       8    DOLLAR10.
+                                  7    TOT_UNITS              Num       8
+                                 10    YEAR_BUILT             Num       8
+                                  4    ZIP_CODE               Num       8
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.BKHOMES           Observations          70
+                         Member Type          DATA                   Variables             16
+                         Engine               PARQUET                Indexes               0
+                         Created              12/15/2026 09:46:41    Observation Length    240
+                         Last Modified        12/15/2026 09:46:41    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  24576
+Max Obs per Page    102
+Filename            /tmp/work/r_47b2c33a408841419b36e0d908f73a4b/work/1fb8d858-63a4-45de-a8f1-b8e60cd97e5a/bkhomes.parqu
+                    et
+Release Created     1.5.141
+Host Created        LINUX
+Inode Number        11894125
+Access Permission   rw-r--r--
+File Size (bytes)   13583
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                  #    Variable               Type    Len    Format
+
+                                  3    ADDRESS                Char     45
+                                  2    BUILDING_CLASS         Char     45
+                                 11    BUILDING_CLASS_CODE    Char      8
+                                  6    COM_UNITS              Num       8
+                                  9    GROSS_SQ_FT            Num       8    COMMA5.
+                                  8    LAND_SQ_FT             Num       8    COMMA5.
+                                 15    MED_INCOME             Num       8    DOLLAR10.
+                                  1    NEIGHBORHOOD           Char     45
+                                 16    REQ_LEASE_INCOME       Num       8    DOLLAR10.
+                                  5    RES_UNITS              Num       8
+                                 14    SAFE_RANK              Num       8
+                                 13    SALE_DATE              Num       8    MMDDYY10.
+                                 12    SALE_PRICE             Num       8    DOLLAR10.
+                                  7    TOT_UNITS              Num       8
+                                 10    YEAR_BUILT             Num       8
+                                  4    ZIP_CODE               Num       8
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SALE_PRICE                                             
+
+                                         Number of Observations Read        70
+                                         Number of Observations Used        70
+
+                                                 Analysis of Variance                          
+
+                                                     Sum of        Mean
+                        Source                 DF      Squares       Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   6  1.063664E12  1.772774E11     97.31    <.0001
+                        Error                  63   1.14774E11   1821809862                    
+                        Corrected Total        69  1.178438E12                                 
+
+                               Root MSE         42682.66466    R-Square            0.9026
+                               Dependent Mean  647036.37143    Adj R-Sq            0.8933
+                               Coeff Var            6.59664
+
+                                                  Parameter Estimates                             
+
+                                              Parameter    Standard                       Variance
+                      Variable           DF    Estimate       Error   t Value  Pr > |t|  Inflation
+                      -----------  --------  ----------  ----------  --------  --------  ---------
+                      Intercept           1      436140      562343      0.78    0.4409          0
+                      SAFE_RANK           1       12039  3961.46668      3.04    0.0035    1.13767
+                      MED_INCOME          1     1.28382     0.31767      4.04    0.0001    1.04055
+                      TOT_UNITS           1  -253.65558  6787.78263     -0.04    0.9703    1.04196
+                      LAND_SQ_FT          1    -9.90540     7.10230     -1.39    0.1680    1.04163
+                      GROSS_SQ_FT         1   185.35714     8.76200     21.15    <.0001    1.19871
+                      YEAR_BUILT          1  -121.37699   291.55123     -0.42    0.6786    1.12999
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SALE_PRICE                                             
+
+                                         Number of Observations Read        70
+                                         Number of Observations Used        70
+
+                                               Forward Selection: Step 1
+                           Variable GROSS_SQ_FT Entered: R-Square = 0.8605 and C(p) = 24.2065
+
+
+                                                 Analysis of Variance                          
+
+                                                     Sum of        Mean
+                        Source                 DF      Squares       Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1  1.014099E12  1.014099E12    419.61    <.0001
+                        Error                  68  1.643391E11   2416750769                    
+                        Corrected Total        69  1.178438E12                                 
+
+                    Variable     Parameter Estimate  Standard Error   Type II SS   F Value    Pr > F
+                    -----------  ------------------  --------------  -----------  --------  --------
+                    Intercept                279326           18888  5.285526E11    218.70    <.0001
+                    GROSS_SQ_FT           188.81414         9.21744  1.014099E12    419.61    <.0001
+
+                                            Bounds on condition number: 1, 1
+
+
+                                               Forward Selection: Step 2
+                            Variable MED_INCOME Entered: R-Square = 0.8857 and C(p) = 9.9375
+
+
+                                                  Analysis of Variance                         
+
+                                                      Sum of        Mean
+                         Source                 DF      Squares      Square   F Value    Pr > F
+                         ---------------  --------  -----------  ----------  --------  --------
+                         Model                   2  1.043738E12  5.21869E11    259.58    <.0001
+                         Error                  67  1.347001E11  2010449739                    
+                         Corrected Total        69  1.178438E12                                
+
+                    Variable     Parameter Estimate  Standard Error   Type II SS   F Value    Pr > F
+                    -----------  ------------------  --------------  -----------  --------  --------
+                    Intercept                194782           27957  97587316325     48.54    <.0001
+                    MED_INCOME              1.26150         0.32855  29638919754     14.74    0.0003
+                    GROSS_SQ_FT           191.80635         8.44304   1.03758E12    516.09    <.0001
+
+                                       Bounds on condition number: 1.0086, 4.0344
+
+
+                                               Forward Selection: Step 3
+                            Variable SAFE_RANK Entered: R-Square = 0.8990 and C(p) = 3.3235
+
+
+                                                 Analysis of Variance                          
+
+                                                     Sum of        Mean
+                        Source                 DF      Squares       Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3  1.059431E12  3.531437E11    195.85    <.0001
+                        Error                  66   1.19007E11   1803135650                    
+                        Corrected Total        69  1.178438E12                                 
+
+                    Variable     Parameter Estimate  Standard Error   Type II SS   F Value    Pr > F
+                    -----------  ------------------  --------------  -----------  --------  --------
+                    Intercept                175625           27261  74834691546     41.50    <.0001
+                    SAFE_RANK                 11425      3872.58422  15693179613      8.70    0.0044
+                    MED_INCOME              1.30815         0.31155  31789406050     17.63    <.0001
+                    GROSS_SQ_FT           184.64430         8.35631   8.80382E11    488.25    <.0001
+
+                                       Bounds on condition number: 1.1016, 9.6337
+
+
+                     No other variable met the 0.0500 significance level for entry into the model.
+
+
+                                              Summary of Forward Selection                                       
+
+           Step  Variable Entered  Number Vars In  Partial R-Square  Model R-Square      C(p)   F Value    Pr > F
+       --------  ----------------  --------------  ----------------  --------------  --------  --------  --------
+              1  GROSS_SQ_FT                    1            0.8605          0.8605   24.2065    419.61    <.0001
+              2  MED_INCOME                     2            0.0252          0.8857    9.9375     14.74    0.0003
+              3  SAFE_RANK                      3            0.0133          0.8990    3.3235      8.70    0.0044
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SALE_PRICE                                             
+
+                                         Number of Observations Read        70
+                                         Number of Observations Used        70
+
+                                                  Adjusted R-Square Selection Method                                                  
+
+Model Index  Number in Model  Adjusted R-Square  R-Square        AIC  Variables in Model                                              
+-----------  ---------------  -----------------  --------  ---------  ----------------------------------------------------------------
+          1                4             0.8963    0.9023  1495.4341  SAFE_RANK MED_INCOME LAND_SQ_FT GROSS_SQ_FT                     
+          2                5             0.8950    0.9026  1497.2431  SAFE_RANK MED_INCOME LAND_SQ_FT GROSS_SQ_FT YEAR_BUILT          
+          3                5             0.8947    0.9023  1497.4338  SAFE_RANK MED_INCOME TOT_UNITS LAND_SQ_FT GROSS_SQ_FT           
+          4                3             0.8944    0.8990  1495.7767  SAFE_RANK MED_INCOME GROSS_SQ_FT                                
+          5                4             0.8934    0.8996  1497.3708  SAFE_RANK MED_INCOME GROSS_SQ_FT YEAR_BUILT                     
+          6                6             0.8933    0.9026  1499.2415  SAFE_RANK MED_INCOME TOT_UNITS LAND_SQ_FT GROSS_SQ_FT YEAR_BUILT
+          7                4             0.8928    0.8990  1497.7736  SAFE_RANK MED_INCOME TOT_UNITS GROSS_SQ_FT                      
+          8                5             0.8918    0.8996  1499.3701  SAFE_RANK MED_INCOME TOT_UNITS GROSS_SQ_FT YEAR_BUILT           
+          9                2             0.8823    0.8857  1502.4475  MED_INCOME GROSS_SQ_FT                                          
+         10                3             0.8822    0.8874  1503.4226  MED_INCOME LAND_SQ_FT GROSS_SQ_FT                               
+         11                3             0.8818    0.8870  1503.6575  MED_INCOME GROSS_SQ_FT YEAR_BUILT                               
+         12                4             0.8814    0.8883  1504.8204  MED_INCOME LAND_SQ_FT GROSS_SQ_FT YEAR_BUILT                    
+         13                3             0.8805    0.8857  1504.4423  MED_INCOME TOT_UNITS GROSS_SQ_FT                                
+         14                4             0.8804    0.8874  1505.4203  MED_INCOME TOT_UNITS LAND_SQ_FT GROSS_SQ_FT                     
+         15                4             0.8800    0.8870  1505.6556  MED_INCOME TOT_UNITS GROSS_SQ_FT YEAR_BUILT                     
+         16                5             0.8796    0.8883  1506.8177  MED_INCOME TOT_UNITS LAND_SQ_FT GROSS_SQ_FT YEAR_BUILT          
+         17                3             0.8699    0.8756  1510.3954  SAFE_RANK LAND_SQ_FT GROSS_SQ_FT                                
+         18                4             0.8697    0.8773  1511.4225  SAFE_RANK LAND_SQ_FT GROSS_SQ_FT YEAR_BUILT                     
+         19                3             0.8688    0.8745  1511.0079  SAFE_RANK GROSS_SQ_FT YEAR_BUILT                                
+         20                2             0.8682    0.8720  1510.3491  SAFE_RANK GROSS_SQ_FT                                           
+         21                4             0.8681    0.8758  1512.2759  SAFE_RANK TOT_UNITS LAND_SQ_FT GROSS_SQ_FT                      
+         22                5             0.8678    0.8774  1513.3771  SAFE_RANK TOT_UNITS LAND_SQ_FT GROSS_SQ_FT YEAR_BUILT           
+         23                4             0.8668    0.8746  1512.9597  SAFE_RANK TOT_UNITS GROSS_SQ_FT YEAR_BUILT                      
+         24                3             0.8665    0.8723  1512.2065  SAFE_RANK TOT_UNITS GROSS_SQ_FT                                 
+         25                2             0.8600    0.8640  1514.5960  GROSS_SQ_FT YEAR_BUILT                                          
+         26                3             0.8592    0.8654  1515.9067  LAND_SQ_FT GROSS_SQ_FT YEAR_BUILT                               
+         27                1             0.8585    0.8605  1514.3692  GROSS_SQ_FT                                                     
+         28                2             0.8583    0.8624  1515.4120  LAND_SQ_FT GROSS_SQ_FT                                          
+         29                3             0.8579    0.8641  1516.5612  TOT_UNITS GROSS_SQ_FT YEAR_BUILT                                
+         30                4             0.8571    0.8654  1517.8742  TOT_UNITS LAND_SQ_FT GROSS_SQ_FT YEAR_BUILT                     
+         31                2             0.8567    0.8608  1516.2336  TOT_UNITS GROSS_SQ_FT                                           
+         32                3             0.8564    0.8627  1517.2927  TOT_UNITS LAND_SQ_FT GROSS_SQ_FT                                
+         33                4             0.1527    0.2018  1642.4881  SAFE_RANK MED_INCOME TOT_UNITS YEAR_BUILT                       
+         34                3             0.1500    0.1870  1641.7800  SAFE_RANK TOT_UNITS YEAR_BUILT                                  
+         35                5             0.1491    0.2108  1643.7021  SAFE_RANK MED_INCOME TOT_UNITS LAND_SQ_FT YEAR_BUILT            
+         36                3             0.1476    0.1847  1641.9782  SAFE_RANK MED_INCOME YEAR_BUILT                                 
+         37                4             0.1461    0.1956  1643.0363  SAFE_RANK TOT_UNITS LAND_SQ_FT YEAR_BUILT                       
+         38                4             0.1444    0.1940  1643.1756  SAFE_RANK MED_INCOME LAND_SQ_FT YEAR_BUILT                      
+         39                2             0.1430    0.1678  1641.4124  SAFE_RANK YEAR_BUILT                                            
+         40                3             0.1393    0.1768  1642.6538  SAFE_RANK LAND_SQ_FT YEAR_BUILT                                 
+         41                2             0.1311    0.1563  1642.3729  SAFE_RANK TOT_UNITS                                             
+         42                1             0.1291    0.1417  1641.5713  SAFE_RANK                                                       
+         43                3             0.1268    0.1648  1643.6647  SAFE_RANK MED_INCOME TOT_UNITS                                  
+         44                2             0.1266    0.1519  1642.7340  SAFE_RANK MED_INCOME                                            
+         45                3             0.1230    0.1611  1643.9719  SAFE_RANK TOT_UNITS LAND_SQ_FT                                  
+         46                2             0.1216    0.1470  1643.1378  SAFE_RANK LAND_SQ_FT                                            
+         47                3             0.1188    0.1571  1644.3063  SAFE_RANK MED_INCOME LAND_SQ_FT                                 
+         48                4             0.1184    0.1695  1645.2672  SAFE_RANK MED_INCOME TOT_UNITS LAND_SQ_FT                       
+         49                2             0.0188    0.0472  1650.8848  TOT_UNITS YEAR_BUILT                                            
+         50                3             0.0125    0.0555  1652.2767  MED_INCOME TOT_UNITS YEAR_BUILT                                 
+         51                1             0.0094    0.0238  1650.5868  YEAR_BUILT                                                      
+         52                3             0.0053    0.0485  1652.7875  TOT_UNITS LAND_SQ_FT YEAR_BUILT                                 
+         53                2             0.0047    0.0336  1651.8779  MED_INCOME YEAR_BUILT                                           
+         54                1             0.0040    0.0185  1650.9649  TOT_UNITS                                                       
+         55                4            -0.0013    0.0568  1654.1778  MED_INCOME TOT_UNITS LAND_SQ_FT YEAR_BUILT                      
+         56                2            -0.0039    0.0252  1652.4848  LAND_SQ_FT YEAR_BUILT                                           
+         57                2            -0.0068    0.0224  1652.6846  MED_INCOME TOT_UNITS                                            
+         58                3            -0.0088    0.0350  1653.7742  MED_INCOME LAND_SQ_FT YEAR_BUILT                                
+         59                1            -0.0094    0.0052  1651.9033  MED_INCOME                                                      
+         60                2            -0.0106    0.0187  1652.9490  TOT_UNITS LAND_SQ_FT                                            
+         61                1            -0.0144    0.0003  1652.2477  LAND_SQ_FT                                                      
+         62                3            -0.0218    0.0226  1654.6711  MED_INCOME TOT_UNITS LAND_SQ_FT                                 
+         63                2            -0.0242    0.0055  1653.8843  MED_INCOME LAND_SQ_FT                                           
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     6
+
+       Obs    _MODEL_    _TYPE_    _DEPVAR_         _RMSE_      Intercept    SAFE_RANK    MED_INCOME    TOT_UNITS
+
+         1    MODEL1     PARMS     SALE_PRICE     42078.72      202597.83     12239.63      1.30340           .
+         2    MODEL1     PARMS     SALE_PRICE     42463.34      175624.95     11424.63      1.30815           .
+         3    MODEL1     PARMS     SALE_PRICE     42348.36      433148.16     12039.92      1.28304           .
+         4    MODEL1     PARMS     SALE_PRICE     42664.87      515344.67     11179.15      1.27801           .
+         5    MODEL1     PARMS     SALE_PRICE     42406.10      202460.70     12238.97      1.30297        105.94
+         6    MODEL1     PARMS     SALE_PRICE     42787.81      175185.22     11423.16      1.30671        359.15
+         7    MODEL1     PARMS     SALE_PRICE     42682.66      436140.39     12039.19      1.28382       -253.66
+         8    MODEL1     PARMS     SALE_PRICE     42996.67      517476.13     11178.51      1.27856       -179.65
+         9    MODEL1     PARMS     SALE_PRICE     44838.04      194781.64          .        1.26150           .
+        10    MODEL1     PARMS     SALE_PRICE     44846.94      214616.50          .        1.25584           .
+        11    MODEL1     PARMS     SALE_PRICE     44922.22      695114.35          .        1.21854           .
+        12    MODEL1     PARMS     SALE_PRICE     45174.76      194167.32          .        1.25951        498.95
+        13    MODEL1     PARMS     SALE_PRICE     44996.61      649975.57          .        1.21884           .
+        14    MODEL1     PARMS     SALE_PRICE     45189.86      214188.79          .        1.25454        328.86
+        15    MODEL1     PARMS     SALE_PRICE     45265.85      698662.84          .        1.21946       -300.55
+        16    MODEL1     PARMS     SALE_PRICE     45345.93      654151.72          .        1.21993       -355.58
+        17    MODEL1     PARMS     SALE_PRICE     47441.46      264453.94     10599.35       .                .
+        18    MODEL1     PARMS     SALE_PRICE     47137.11      291886.61     11441.35       .                .
+        19    MODEL1     PARMS     SALE_PRICE     47343.78      944834.69     10143.03       .                .
+        20    MODEL1     PARMS     SALE_PRICE     47169.40      866986.21     10971.44       .                .
+        21    MODEL1     PARMS     SALE_PRICE     47750.86      260338.14     10595.01       .            2752.02
+        22    MODEL1     PARMS     SALE_PRICE     47457.78      287990.41     11431.97       .            2486.00
+        23    MODEL1     PARMS     SALE_PRICE     47690.16      924200.56     10152.75       .            1600.88
+        24    MODEL1     PARMS     SALE_PRICE     47521.07      847274.49     10979.78       .            1536.48
+        25    MODEL1     PARMS     SALE_PRICE     49160.46      279326.23          .         .                .
+        26    MODEL1     PARMS     SALE_PRICE     48902.66     1090437.08          .         .                .
+        27    MODEL1     PARMS     SALE_PRICE     49188.54      300095.78          .         .                .
+        28    MODEL1     PARMS     SALE_PRICE     49029.75     1045581.80          .         .                .
+        29    MODEL1     PARMS     SALE_PRICE     49478.03      275130.04          .         .            2801.65
+        30    MODEL1     PARMS     SALE_PRICE     49259.51     1072315.14          .         .            1415.54
+        31    MODEL1     PARMS     SALE_PRICE     49517.54      295995.20          .         .            2611.89
+        32    MODEL1     PARMS     SALE_PRICE     49394.00     1028235.07          .         .            1361.51
+        33    MODEL1     PARMS     SALE_PRICE    120984.61    -1621562.76     35856.65       .                .
+        34    MODEL1     PARMS     SALE_PRICE    121958.00      553051.62     35561.80       .                .
+        35    MODEL1     PARMS     SALE_PRICE    120484.66    -1860374.56     35347.98       .           23574.37
+        36    MODEL1     PARMS     SALE_PRICE    120655.34    -1986778.12     36840.09      1.04671           .
+        37    MODEL1     PARMS     SALE_PRICE    121817.45      517502.48     35097.71       .           20430.92
+        38    MODEL1     PARMS     SALE_PRICE    120292.70    -2191308.72     36299.18      0.98415      22344.80
+        39    MODEL1     PARMS     SALE_PRICE    121239.01    -1746089.15     37190.70       .                .
+        40    MODEL1     PARMS     SALE_PRICE    122132.11      501069.36     36284.81      0.80243           .
+        41    MODEL1     PARMS     SALE_PRICE    120764.67    -1979932.10     36658.78       .           23343.88
+        42    MODEL1     PARMS     SALE_PRICE    122484.88      586309.37     36560.99       .                .
+        43    MODEL1     PARMS     SALE_PRICE    120884.90    -2117088.24     38207.75      1.05684           .
+        44    MODEL1     PARMS     SALE_PRICE    122117.55      472005.47     35786.03      0.73410      19247.58
+        45    MODEL1     PARMS     SALE_PRICE    120550.13    -2316650.10     37644.52      0.99477      22096.78
+        46    MODEL1     PARMS     SALE_PRICE    122385.80      549807.72     36058.50       .           20099.65
+        47    MODEL1     PARMS     SALE_PRICE    122678.53      534245.92     37266.68      0.79720           .
+        48    MODEL1     PARMS     SALE_PRICE    122704.42      504249.38     36734.26      0.73024      18925.61
+        49    MODEL1     PARMS     SALE_PRICE    130070.02    -1428019.95          .         .                .
+        50    MODEL1     PARMS     SALE_PRICE    129453.65    -1694905.98          .         .           26046.27
+        51    MODEL1     PARMS     SALE_PRICE    130421.76      605660.52          .         .           22986.58
+        52    MODEL1     PARMS     SALE_PRICE    130375.20    -1701922.11          .        0.79658           .
+        53    MODEL1     PARMS     SALE_PRICE    131298.94      611308.24          .        0.57257           .
+        54    MODEL1     PARMS     SALE_PRICE    131622.26      655772.12          .         .                .
+        55    MODEL1     PARMS     SALE_PRICE    129865.37    -1937148.44          .        0.73022      25183.31
+        56    MODEL1     PARMS     SALE_PRICE    130941.63    -1474222.69          .         .                .
+        57    MODEL1     PARMS     SALE_PRICE    131128.67      576008.46          .        0.49734      22218.84
+        58    MODEL1     PARMS     SALE_PRICE    130340.07    -1738926.07          .         .           25992.39
+        59    MODEL1     PARMS     SALE_PRICE    131376.57      613039.37          .         .           22931.04
+        60    MODEL1     PARMS     SALE_PRICE    131261.95    -1748368.72          .        0.79691           .
+        61    MODEL1     PARMS     SALE_PRICE    132257.13      619507.13          .        0.56997           .
+        62    MODEL1     PARMS     SALE_PRICE    130768.11    -1981493.59          .        0.73068      25128.67
+        63    MODEL1     PARMS     SALE_PRICE    132105.53      582940.31          .        0.49533      22170.67
+
+       Obs    LAND_SQ_FT    GROSS_SQ_FT    YEAR_BUILT    SALE_PRICE    _IN_    _P_    _EDF_      _RSQ_      _AIC_
+
+         1     -10.3126       184.442            .           -1          4      5       65     0.90234    1495.43
+         2        .           184.644            .           -1          3      4       66     0.89901    1495.78
+         3      -9.9033       185.306        -119.99         -1          5      6       64     0.90260    1497.24
+         4        .           185.901        -175.99         -1          4      5       65     0.89960    1497.37
+         5     -10.3097       184.424            .           -1          5      6       64     0.90234    1497.43
+         6        .           184.586            .           -1          4      5       65     0.89902    1497.77
+         7      -9.9054       185.357        -121.38         -1          6      7       63     0.90260    1499.24
+         8        .           185.937        -176.98         -1          5      6       64     0.89960    1499.37
+         9        .           191.806            .           -1          2      3       67     0.88570    1502.45
+        10      -7.2178       192.022            .           -1          3      4       66     0.88736    1503.42
+        11        .           193.432        -259.51         -1          3      4       66     0.88698    1503.66
+        12        .           191.724            .           -1          3      4       66     0.88570    1504.44
+        13      -6.5398       193.422        -226.78         -1          4      5       65     0.88832    1504.82
+        14      -7.2095       191.968            .           -1          4      5       65     0.88736    1505.42
+        15        .           193.492        -261.16         -1          4      5       65     0.88698    1505.66
+        16      -6.5430       193.493        -228.71         -1          5      6       64     0.88833    1506.82
+        17        .           182.067            .           -1          2      3       67     0.87204    1510.35
+        18     -10.6153       181.868            .           -1          3      4       66     0.87556    1510.40
+        19        .           184.718        -354.61         -1          3      4       66     0.87447    1511.01
+        20      -9.5763       184.139        -301.13         -1          4      5       65     0.87728    1511.42
+        21        .           181.642            .           -1          3      4       66     0.87230    1512.21
+        22     -10.5463       181.486            .           -1          4      5       65     0.87577    1512.28
+        23        .           184.400        -345.10         -1          4      5       65     0.87455    1512.96
+        24      -9.5650       183.834        -292.07         -1          5      6       64     0.87736    1513.38
+        25        .           188.814            .           -1          1      2       68     0.86055    1514.37
+        26        .           191.631        -423.14         -1          2      3       67     0.86403    1514.60
+        27      -7.7051       189.059            .           -1          2      3       67     0.86244    1515.41
+        28      -6.5126       191.621        -390.58         -1          3      4       66     0.86537    1515.91
+        29        .           188.379            .           -1          2      3       67     0.86081    1516.23
+        30        .           191.356        -414.79         -1          3      4       66     0.86410    1516.56
+        31      -7.6351       188.651            .           -1          3      4       66     0.86267    1517.29
+        32      -6.5004       191.356        -382.61         -1          4      5       65     0.86543    1517.87
+        33        .              .           1126.42         -1          2      3       67     0.16780    1641.41
+        34        .              .               .           -1          1      2       68     0.14173    1641.57
+        35        .              .           1228.88         -1          3      4       66     0.18698    1641.78
+        36        .              .           1280.48         -1          3      4       66     0.18468    1641.98
+        37        .              .               .           -1          2      3       67     0.15630    1642.37
+        38        .              .           1368.38         -1          4      5       65     0.20185    1642.49
+        39     -17.0849          .           1213.53         -1          3      4       66     0.17677    1642.65
+        40        .              .               .           -1          2      3       67     0.15194    1642.73
+        41     -16.7236          .           1313.14         -1          4      5       65     0.19557    1643.04
+        42     -13.0191          .               .           -1          2      3       67     0.14703    1643.14
+        43     -17.3935          .           1370.65         -1          4      5       65     0.19397    1643.18
+        44        .              .               .           -1          3      4       66     0.16479    1643.66
+        45     -17.0333          .           1455.71         -1          5      6       64     0.21076    1643.70
+        46     -12.4206          .               .           -1          3      4       66     0.16112    1643.97
+        47     -12.8548          .               .           -1          3      4       66     0.15710    1644.31
+        48     -12.3050          .               .           -1          4      5       65     0.16952    1645.27
+        49        .              .           1075.24         -1          1      2       68     0.02376    1650.59
+        50        .              .           1189.24         -1          2      3       67     0.04721    1650.88
+        51        .              .               .           -1          1      2       68     0.01847    1650.96
+        52        .              .           1191.41         -1          2      3       67     0.03360    1651.88
+        53        .              .               .           -1          1      2       68     0.00523    1651.90
+        54      -3.1681          .               .           -1          1      2       68     0.00032    1652.25
+        55        .              .           1291.96         -1          3      4       66     0.05545    1652.28
+        56      -6.7280          .           1108.79         -1          2      3       67     0.02518    1652.48
+        57        .              .               .           -1          2      3       67     0.02240    1652.68
+        58      -6.4906          .           1221.37         -1          3      4       66     0.04853    1652.79
+        59      -2.6398          .               .           -1          2      3       67     0.01870    1652.95
+        60      -6.7471          .           1225.11         -1          3      4       66     0.03503    1653.77
+        61      -2.9147          .               .           -1          2      3       67     0.00550    1653.88
+        62      -6.5160          .           1324.28         -1          4      5       65     0.05679    1654.18
+        63      -2.4371          .               .           -1          3      4       66     0.02258    1654.67
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     7
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SALE_PRICE                                             
+
+                                         Number of Observations Read        70
+                                         Number of Observations Used        70
+
+                                                 Analysis of Variance                          
+
+                                                     Sum of        Mean
+                        Source                 DF      Squares       Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   5  1.060121E12  2.120241E11    114.69    <.0001
+                        Error                  64  1.183177E11   1848713361                    
+                        Corrected Total        69  1.178438E12                                 
+
+                               Root MSE         42996.66686    R-Square            0.8996
+                               Dependent Mean  647036.37143    Adj R-Sq            0.8918
+                               Coeff Var            6.64517
+
+                                                  Parameter Estimates                       
+
+                                                   Parameter    Standard                    
+                           Variable           DF    Estimate       Error   t Value  Pr > |t|
+                           -----------  --------  ----------  ----------  --------  --------
+                           Intercept           1      517476      563425      0.92    0.3618
+                           SAFE_RANK           1       11179  3941.89123      2.84    0.0061
+                           MED_INCOME          1     1.27856     0.31999      4.00    0.0002
+                           TOT_UNITS           1  -179.65343  6837.50918     -0.03    0.9791
+                           GROSS_SQ_FT         1   185.93688     8.81652     21.09    <.0001
+                           YEAR_BUILT          1  -176.98124   290.93706     -0.61    0.5451
+

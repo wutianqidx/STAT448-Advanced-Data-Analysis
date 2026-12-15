@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-15T09:47:19.892297Z",
+  "_captured_run_id": "r_aa06ee8cc27e465dade2cab78bbb29dd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.BIRTH2007_1 has 20 observations and 20 variables.",
+    "NOTE: The data set WORK.BIRTH2007_2 has 20 observations and 20 variables.",
+    "NOTE: The data set WORK.BIRTH2007_3 has 20 observations and 20 variables.",
+    "NOTE: The data set WORK.BIRTH2007_4 has 20 observations and 20 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

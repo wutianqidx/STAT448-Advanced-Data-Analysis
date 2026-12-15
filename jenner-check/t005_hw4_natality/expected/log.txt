@@ -1,0 +1,314 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data birth2007_1;
+5          infile cards
+6                 dsd firstobs=2 ;
+7          input DBWT BWTR4 MRACEREC MAR SEX $ MAGER MAGER9 CIG_REC $ CIG_1 CIG_2
+8                CIG_3 WTGAIN PRECARE_REC MEDUC BFACIL3 RDMETH_REC ATTEND APGAR5 APGAR5R DPLURAL;
+9          cards;
+31         ;
+32         run;
+
+NOTE: The data set WORK.BIRTH2007_1 has 20 observations and 20 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33         data birth2007_2;
+34         infile cards
+35                dsd firstobs=2 ;
+36         input DBWT BWTR4 MRACEREC MAR SEX $ MAGER MAGER9 CIG_REC $ CIG_1 CIG_2
+37               CIG_3 WTGAIN PRECARE_REC MEDUC BFACIL3 RDMETH_REC ATTEND APGAR5 APGAR5R DPLURAL;
+38         cards;
+60         ;
+61         run;
+
+NOTE: The data set WORK.BIRTH2007_2 has 20 observations and 20 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+62         data birth2007_3;
+63         infile cards
+64                dsd firstobs=2 ;
+65         input DBWT BWTR4 MRACEREC MAR SEX $ MAGER MAGER9 CIG_REC $ CIG_1 CIG_2
+66               CIG_3 WTGAIN PRECARE_REC MEDUC BFACIL3 RDMETH_REC ATTEND APGAR5 APGAR5R DPLURAL;
+67         cards;
+89         ;
+90         run;
+
+NOTE: The data set WORK.BIRTH2007_3 has 20 observations and 20 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+91         data birth2007_4;
+92         infile cards
+93                dsd firstobs=2 ;
+94         input DBWT BWTR4 MRACEREC MAR SEX $ MAGER MAGER9 CIG_REC $ CIG_1 CIG_2
+95               CIG_3 WTGAIN PRECARE_REC MEDUC BFACIL3 RDMETH_REC ATTEND APGAR5 APGAR5R DPLURAL;
+96         cards;
+118        ;
+119        run;
+
+NOTE: The data set WORK.BIRTH2007_4 has 20 observations and 20 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+120        data birth2007_5;
+121        infile cards
+122               dsd firstobs=2 ;
+123        input DBWT BWTR4 MRACEREC MAR SEX $ MAGER MAGER9 CIG_REC $ CIG_1 CIG_2
+124              CIG_3 WTGAIN PRECARE_REC MEDUC BFACIL3 RDMETH_REC ATTEND APGAR5 APGAR5R DPLURAL;
+125        cards;
+147        ;
+148        run;
+
+NOTE: The data set WORK.BIRTH2007_5 has 20 observations and 20 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+149        data birth2007;
+150         set birth2007_1 birth2007_2 birth2007_3 birth2007_4 birth2007_5;
+151         BWTRC=BWTR4;
+152         MAGERC=MAGER9-1;
+153         if BFACIL3=1 then BFACIL=1;
+154          else if BFACIL3=2 then BFACIL=0;
+155         if MRACEREC=1 then MRACE=0;
+156          else MRACE=1;
+157         if MAR=1 then MARR=0;
+158          else if MAR=2 then MARR=1;
+159         if ATTEND in (1,2) then ATTENDC=1;
+160          else if ATTEND=3 then ATTENDC=2;
+161           else if ATTEND=4 then ATTENDC=3;
+162            else if ATTEND=5 then ATTENDC=4;
+163         where DBWT < 9999 and BWTR4 <4 and MAGER between 18 and 45 and CIG_REC ^='U' and
+164               CIG_1 <99 and CIG_2 <99 and CIG_3 <99 and WTGAIN < 99 and
+165               PRECARE_REC <5 and MEDUC <9 and BFACIL3 < 3 and RDMETH_REC < 5 and
+166               APGAR5 < 11 and DPLURAL=1;
+167         if 1<=ATTENDC<=4;
+168         drop BFACIL3 MRACEREC MAR BWTR4 ATTEND MAGER9;
+169        run;
+
+NOTE: There were 20 observations read from the data set WORK.BIRTH2007_1.
+      WHERE (DBWT<9999) and (BWTR4<4) and (MAGER>=18 and MAGER<=45) and (CIG_REC not = 'U') and (CIG_1<99) and 
+      (CIG_2<99) and (CIG_3<99) and (WTGAIN<99) and (PRECARE_REC<5) and (MEDUC<9) and (BFACIL3<3) and (RDMETH_REC<5) 
+      and (APGAR5<11) and (DPLURAL=1);
+NOTE: There were 20 observations read from the data set WORK.BIRTH2007_2.
+      WHERE (DBWT<9999) and (BWTR4<4) and (MAGER>=18 and MAGER<=45) and (CIG_REC not = 'U') and (CIG_1<99) and 
+      (CIG_2<99) and (CIG_3<99) and (WTGAIN<99) and (PRECARE_REC<5) and (MEDUC<9) and (BFACIL3<3) and (RDMETH_REC<5) 
+      and (APGAR5<11) and (DPLURAL=1);
+NOTE: There were 20 observations read from the data set WORK.BIRTH2007_3.
+      WHERE (DBWT<9999) and (BWTR4<4) and (MAGER>=18 and MAGER<=45) and (CIG_REC not = 'U') and (CIG_1<99) and 
+      (CIG_2<99) and (CIG_3<99) and (WTGAIN<99) and (PRECARE_REC<5) and (MEDUC<9) and (BFACIL3<3) and (RDMETH_REC<5) 
+      and (APGAR5<11) and (DPLURAL=1);
+NOTE: There were 20 observations read from the data set WORK.BIRTH2007_4.
+      WHERE (DBWT<9999) and (BWTR4<4) and (MAGER>=18 and MAGER<=45) and (CIG_REC not = 'U') and (CIG_1<99) and 
+      (CIG_2<99) and (CIG_3<99) and (WTGAIN<99) and (PRECARE_REC<5) and (MEDUC<9) and (BFACIL3<3) and (RDMETH_REC<5) 
+      and (APGAR5<11) and (DPLURAL=1);
+NOTE: There were 20 observations read from the data set WORK.BIRTH2007_5.
+      WHERE (DBWT<9999) and (BWTR4<4) and (MAGER>=18 and MAGER<=45) and (CIG_REC not = 'U') and (CIG_1<99) and 
+      (CIG_2<99) and (CIG_3<99) and (WTGAIN<99) and (PRECARE_REC<5) and (MEDUC<9) and (BFACIL3<3) and (RDMETH_REC<5) 
+      and (APGAR5<11) and (DPLURAL=1);
+NOTE: The data set WORK.BIRTH2007 has 100 observations and 20 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+170        proc contents data=birth2007;
+171        run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+172
+173        *1;
+174        proc freq data = birth2007;
+175        table BWTRC*APGAR5R;
+176        run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+177
+178
+179        *2;
+180        proc freq data = birth2007;
+181        table BWTRC*MAGERC;
+182        run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+183
+184        *3;
+185        data birth2007_1;
+186        set birth2007;
+187        if DBWT <2500 then DBWTB=1;
+188        else if DBWT>=2500 then DBWTB=0;
+189        run;
+
+NOTE: There were 100 observations read from the data set WORK.BIRTH2007.
+NOTE: The data set WORK.BIRTH2007_1 has 100 observations and 21 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+190
+191        proc logistic data = birth2007_1 ;
+192         class MRACE(param=ref ref='1') MARR(param=ref ref='1') RDMETH_REC(param=ref ref='4')
+193         		MAGERC(param=ref ref='7')  PRECARE_REC(param=ref ref='4') MEDUC(param=ref ref='8');
+194         model DBWTB(ref = '0') = MRACE MARR WTGAIN RDMETH_REC MAGERC PRECARE_REC MEDUC;
+195        run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+196
+197
+198        *4;
+199        proc logistic data = birth2007_1 ;
+200         class MRACE(param=ref ref='1') MARR(param=ref ref='1') RDMETH_REC(param=ref ref='4')
+201         		MAGERC(param=ref ref='7')  PRECARE_REC(param=ref ref='4') MEDUC(param=ref ref='8');
+202         model DBWTB(ref = '0') = MRACE MARR WTGAIN RDMETH_REC MAGERC PRECARE_REC MEDUC
+203         /selection = stepwise sle=0.05 sls=0.05 ;
+204         output out=birth2007_cbar CBAR = CBAR;
+205        run;
+NOTE: The data set WORK.BIRTH2007_CBAR has 100 observations and 22 variables.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+206
+207        proc print data = birth2007_cbar;
+208        where CBAR>0.5;
+209        run;
+NOTE: No observations were selected from data set WORK.BIRTH2007_CBAR.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+210
+211        *5;
+212        proc logistic data = birth2007_1 ;
+213         class MRACE(param=ref ref='1') MARR(param=ref ref='1') RDMETH_REC(param=ref ref='4')
+214         		MAGERC(param=ref ref='7')  PRECARE_REC(param=ref ref='4') MEDUC(param=ref ref='8');
+215         model DBWTB(ref = '0') = MRACE MARR WTGAIN RDMETH_REC MAGERC PRECARE_REC MEDUC/lackfit rsquare ;
+216        run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+217
+218        *6;
+219        proc logistic data = birth2007;
+220         class MRACE(param=ref ref='1') MARR(param=ref ref='1') RDMETH_REC(param=ref ref='4')
+221         		MAGERC(param=ref ref='7')  PRECARE_REC(param=ref ref='4') MEDUC(param=ref ref='8');
+222         model APGAR5R = MRACE MARR WTGAIN RDMETH_REC MAGERC PRECARE_REC MEDUC
+223         /link = clogit;
+224        run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+225
+226        *7;
+227        proc logistic data = birth2007;
+228         class MRACE(param=ref ref='1') MARR(param=ref ref='1') RDMETH_REC(param=ref ref='4')
+229         		MAGERC(param=ref ref='7')  PRECARE_REC(param=ref ref='4') MEDUC(param=ref ref='8');
+230         model APGAR5R = MRACE MARR WTGAIN RDMETH_REC MAGERC PRECARE_REC MEDUC
+231         /link = clogit selection= stepwise sle=0.05 sls=0.05;
+232        run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+233
+234        *8;
+235        proc logistic data = birth2007;
+236         class MRACE(param=ref ref='1') RDMETH_REC(param=ref ref='4')
+237         		MAGERC(param=ref ref='7')  PRECARE_REC(param=ref ref='4') MEDUC(param=ref ref='8');
+238         model APGAR5R = MRACE WTGAIN RDMETH_REC MAGERC PRECARE_REC MEDUC
+239         /link = clogit lackfit rsquare;
+240        run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+241
+242        *9;
+243        data cigbirth2007;
+244        set birth2007;
+245        where CIG_REC = 'Y';
+246        DAILYCIG_AVG = round((CIG_1+CIG_2+CIG_3)/3);
+247        run;
+
+NOTE: There were 45 observations read from the data set WORK.BIRTH2007.
+      WHERE CIG_REC='Y';
+NOTE: The data set WORK.CIGBIRTH2007 has 45 observations and 21 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+248
+249        proc genmod data = cigbirth2007;
+250         class MRACE(param=ref ref='1') MARR(param=ref ref='1')
+251         		MAGERC(param=ref ref='7')  PRECARE_REC(param=ref ref='4') MEDUC(param=ref ref='8');
+252         model DAILYCIG_AVG = MRACE MARR WTGAIN MAGERC PRECARE_REC MEDUC
+253         / dist=poisson link=log type1 type3;
+254        run;
+NOTE: Algorithm converged.
+NOTE: PROCEDURE GENMOD used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+255
+256
+257        *10;
+258        proc genmod data = cigbirth2007;
+259         class MRACE(param=ref ref='1') MARR(param=ref ref='1')
+260         		MAGERC(param=ref ref='7')  PRECARE_REC(param=ref ref='4') MEDUC(param=ref ref='8');
+261         model DAILYCIG_AVG = MRACE MARR WTGAIN MAGERC PRECARE_REC MEDUC
+262         / dist=poisson link=log scale=deviance type1 type3;
+263         output out=cigbirth2007_1 cooksd= cook1 ;
+264        run;
+NOTE: Algorithm converged.
+NOTE: The data set WORK.CIGBIRTH2007_1 has 45 observations and 22 variables.
+NOTE: PROCEDURE GENMOD used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+      
+
+265
+266        proc print data=cigbirth2007_1;
+267         where cook1 > 1;
+268        run;
+NOTE: No observations were selected from data set WORK.CIGBIRTH2007_1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,126 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data bkhomessmall;
+5           length NEIGHBORHOOD $45. BUILDING_CLASS $45. ADDRESS $45.;
+6           infile cards dsd firstobs=2;
+7           input NEIGHBORHOOD $ BUILDING_CLASS $ ADDRESS $ ZIP_CODE RES_UNITS COM_UNITS TOT_UNITS LAND_SQ_FT :comma5. GROSS_SQ_FT :comma5. YEAR_BUILT BUILDING_CLASS_CODE $ SALE_PRICE :dollar11. SALE_DATE :mmddyy10. SAFE_RANK MED_INCOME :dollar10. REQ_LEASE_INCOME :dollar10. LOG_SALE_PRICE;
+8           format LAND_SQ_FT comma5. GROSS_SQ_FT comma5. SALE_PRICE dollar10. MED_INCOME dollar10. REQ_LEASE_INCOME dollar10. SALE_DATE mmddyy10. LOG_SALE_PRICE 6.3;
+9           drop LOG_SALE_PRICE;
+10          if res_units < 5 ;
+11         cards;
+53         ;
+54         run;
+
+NOTE: The data set WORK.BKHOMESSMALL has 40 observations and 16 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+55         proc contents data=bkhomessmall;
+56         run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+57
+58         data bkhomes;
+59          length NEIGHBORHOOD $45. BUILDING_CLASS $45. ADDRESS $45.;
+60          infile cards dsd firstobs=2;
+61          input NEIGHBORHOOD $ BUILDING_CLASS $ ADDRESS $ ZIP_CODE RES_UNITS COM_UNITS TOT_UNITS LAND_SQ_FT :comma5. GROSS_SQ_FT :comma5. YEAR_BUILT BUILDING_CLASS_CODE $ SALE_PRICE :dollar11. SALE_DATE :mmddyy10. SAFE_RANK MED_INCOME REQ_LEASE_INCOME;
+62          format LAND_SQ_FT comma5. GROSS_SQ_FT comma5. SALE_PRICE dollar10. MED_INCOME dollar10. REQ_LEASE_INCOME dollar10. SALE_DATE mmddyy10.;
+63          if res_units < 5 ;
+64         cards;
+136        ;
+137        run;
+
+NOTE: The data set WORK.BKHOMES has 70 observations and 16 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+138        data bkhomes;
+139         set bkhomes;
+140         where building_class contains '01' or building_class contains '02' or building_class contains '03' ;
+141        run;
+
+NOTE: There were 70 observations read from the data set WORK.BKHOMES.
+      WHERE (building_class contains '01') or (building_class contains '02') or (building_class contains '03');
+NOTE: The data set WORK.BKHOMES has 70 observations and 16 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+142        proc contents data=bkhomes;
+143        run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+144
+145
+146        *7;
+147        proc reg data=bkhomes plots=diagnostics;
+148         model SALE_PRICE = SAFE_RANK MED_INCOME TOT_UNITS--YEAR_BUILT / VIF;
+149        run;
+150
+151        *9;
+152        proc reg data = bkhomes;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+153         model SALE_PRICE = SAFE_RANK MED_INCOME TOT_UNITS--YEAR_BUILT / selection = f sle=0.05;
+154        run;
+155
+156        proc reg data = bkhomes outest= bkhomes_2;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+157         model SALE_PRICE = SAFE_RANK MED_INCOME TOT_UNITS--YEAR_BUILT / selection = adjrsq aic;
+158        run;
+159
+160        proc sort data = bkhomes_2;
+NOTE: The data set WORK.BKHOMES_2 has 63 observations and 17 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+161         by _aic_ _rsq_;
+162        run;
+NOTE: There were 63 observations read from the data set WORK.BKHOMES_2.
+NOTE: The data set WORK.BKHOMES_2 has 63 observations and 17 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+163
+164        proc print data = bkhomes_2;
+165        run;
+
+NOTE: There were 63 observations read from the data set WORK.BKHOMES_2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+166
+167        proc reg data=bkhomes plots=diagnostics;
+168         model SALE_PRICE = SAFE_RANK MED_INCOME TOT_UNITS GROSS_SQ_FT YEAR_BUILT;
+169        run;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

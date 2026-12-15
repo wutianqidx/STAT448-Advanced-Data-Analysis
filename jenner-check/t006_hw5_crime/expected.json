@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-15T09:47:30.888189Z",
+  "_captured_run_id": "r_35a400a94f90451abff6635e29cee85e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CRIME2012 has 16 observations and 9 variables.",
+    "NOTE: There were 16 observations read from the data set WORK.CRIME2012_TREE1.",
+    "NOTE: The data set WORK.CRIME2012_TREE1 has 16 observations and 11 variables.",
+    "NOTE: There were 16 observations read from the data set WORK.CRIME2012_TREE3."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

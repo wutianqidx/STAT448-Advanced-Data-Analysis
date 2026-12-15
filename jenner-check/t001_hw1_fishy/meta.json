@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hw1_fishy",
+  "source_file": "homework/HW1/HW#1_twu38.sas",
+  "source_blob_sha": "49c53a23461375471f59f8979ea2f1f0e4f85ff3",
+  "source_commit": "b8b3869547ecd228363aa104f9b413e4a9e5be5d",
+  "notes": "HW1 fishy analysis (corr, univariate, ttest); fishy.csv replaced by 30 inline mock rows (2 species); path-only substitution"
+}

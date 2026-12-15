@@ -1,0 +1,183 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data fishy;
+5            infile cards dsd dlm=',' firstobs=2;
+6            input species $ weight length1 length3 height;
+7          cards;
+39         ;
+40         run;
+
+NOTE: The data set WORK.FISHY has 30 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+41
+42         *(a);
+43         proc sgscatter data=fishy;
+44           title "Scatterplot Matrix for fishy Data";
+45           matrix weight length1 length3 height;
+46         run;
+NOTE: PROCEDURE SGSCATTER used (Total process time):
+      real time           0.20 seconds
+      cpu time            0.18 seconds
+      
+
+47
+48         *(b);
+49         proc corr data = fishy;
+50           title "Linear Correlation Analyses for fishy Data";
+51         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+52
+53         proc corr data = fishy spearman;
+54           title "Nonlinear Correlation Analyses for fishy Data";
+55         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+56
+57         *(c);
+58         proc corr data = fishy nosimple;
+59           by species;
+60           title "Linear Correlation Analyses by group for fishy Data";
+61         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+62
+63         proc corr data = fishy nosimple spearman;
+64           by species;
+65           title "Nonlinear Correlation Analyses by group for fishy Data";
+66         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+67
+68         *(d);
+69         proc sgplot data=fishy;
+70          title "Vertical Box Plot of Weight";
+71          vbox weight;
+72         run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.06 seconds
+      cpu time            0.06 seconds
+      
+
+73
+74         *(e);
+75         proc sgplot data=fishy;
+76           title "Vertical Box Plot of Weight by species";
+77           vbox weight / category=species;
+78         run;
+NOTE: Listing image output written to ./ods_output/sgplot1.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.07 seconds
+      cpu time            0.07 seconds
+      
+
+79
+80         *(f);
+81         proc univariate data=fishy;
+82          var length1 weight;
+83          histogram;
+84          qqplot;
+85         run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.25 seconds
+      cpu time            0.25 seconds
+      
+
+86
+87         *(g);
+88         proc univariate data=fishy;
+89          var length3 height;
+90          by species;
+91          histogram;
+92          qqplot;
+93         run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.51 seconds
+      cpu time            0.51 seconds
+      
+
+94
+95         *(h);
+96         proc univariate data=fishy mu0=30 normaltest cibasic alpha=0.05;
+97          var length1;
+98          ods select TestsForLocation TestsForNormality BasicIntervals;
+99         run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+100        proc ttest data = fishy h0=30;
+101          var length1;
+102          ods select ConfLimits TTests;
+103        run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+104
+105        *(i);
+106        proc univariate data= fishy normaltest;
+107         var length3;
+108         by species;
+109         ods select TestsForLocation TestsForNormality BasicIntervals;
+110        run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+111        proc ttest data=fishy;
+112        class species;
+113        var length3;
+114        ods select TTests Equality ConfLimits;
+115        run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+116
+117        *(j);
+118        data log_fishy;
+119         set fishy;
+120         lnweight = log(weight);
+121        run;
+
+NOTE: There were 30 observations read from the data set WORK.FISHY.
+NOTE: The data set WORK.LOG_FISHY has 30 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+122        proc univariate data= log_fishy normaltest;
+123         var lnweight;
+124         by species;
+125         ods select TestsForLocation TestsForNormality BasicIntervals;
+126        run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

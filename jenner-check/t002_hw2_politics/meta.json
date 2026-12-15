@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hw2_politics",
+  "source_file": "homework/HW2/HW2_twu38.sas",
+  "source_blob_sha": "cb843962bd024c547cc4802bc6384cc310d4a4a3",
+  "source_commit": "b8b3869547ecd228363aa104f9b413e4a9e5be5d",
+  "notes": "HW2 politics contributions (freq, anova, sgplot); politics.csv replaced by 60 inline mock rows; only the steps through the PROC ANOVA of part (h) are included"
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-15T09:46:40.436931Z",
+  "_captured_run_id": "r_5a9875bb586b4ab79c1cfc0dcbf7b04e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.BKHOMESSMALL has 40 observations and 16 variables.",
+    "NOTE: The data set WORK.BKHOMES has 70 observations and 16 variables.",
+    "NOTE: There were 70 observations read from the data set WORK.BKHOMES."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
