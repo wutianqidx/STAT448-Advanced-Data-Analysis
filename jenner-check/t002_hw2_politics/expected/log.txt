@@ -1,0 +1,130 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data politics;
+5           length can_off $3 can_nam $90 can_off_sta $2 can_par_aff $3 can_status $10;
+6           infile cards dlm=',' dsd firstobs=2;
+7           input can_off $ can_nam $ can_off_sta $ can_par_aff $ can_status $ ind_con :dollar13.2 ;
+8           format can_status $1. ind_con dollar13.2 ;
+9           if can_par_aff not in ('DEM','REP') then party='OTH';
+10           else party=can_par_aff;
+11          if can_off_sta in ('CO','FL','IA','MI','MN','OH','NV','NH','NC','PA','VA','WI') then swingstate=1;
+12           else swingstate=0;
+13          if ind_con >= 1000000 then contributiongroup='high';
+14           else if 250000 <= ind_con < 1000000 then contributiongroup='mid';
+15            else if ind_con < 250000 then contributiongroup='low';
+16             else contributiongroup=' ';
+17            *format contributiongroup $6.;
+18         drop can_par_aff;
+19         cards;
+81         ;
+82         run;
+
+NOTE: The data set WORK.POLITICS has 60 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+83
+84         *(a);
+85         proc sort data = politics;
+86          by descending ind_con;
+87         run;
+NOTE: There were 60 observations read from the data set WORK.POLITICS.
+NOTE: The data set WORK.POLITICS has 60 observations and 8 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+      
+
+88
+89         title 'Candidates swinging from other parties' ;
+90         proc print data = politics;
+91          where swingstate = 1 and party = 'OTH';
+92         run;
+
+NOTE: There were 12 observations read from the data set WORK.POLITICS.
+      WHERE (swingstate=1) and (party='OTH');
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+93
+94         *(b);
+95         title 'Bar plot of the contributions group among the political parties';
+96         proc sgplot data = politics;
+97          vbar contributiongroup / group = party groupdisplay=cluster;
+98         run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.16 seconds
+      cpu time            0.15 seconds
+      
+
+99
+100        *(c);
+101        title 'Bar plot of the contributions group among the candidate’s status';
+102        proc sgplot data = politics;
+103         vbar contributiongroup / group = can_status groupdisplay=cluster;
+104        run;
+NOTE: Listing image output written to ./ods_output/sgplot1.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.11 seconds
+      cpu time            0.11 seconds
+      
+
+105
+106        *(d);
+107        proc freq data = politics;
+108         tables swingstate*can_off / expected riskdiff;
+109        run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+110
+111        *(e);
+112        proc freq data = politics;
+113         tables swingstate*can_off / expected or(cl=wald);
+114        run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+115
+116        *(f);
+117        proc freq data = politics;
+118         tables swingstate*can_off / expected chisq;
+119        run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+120
+121        *(g);
+122        proc freq data = politics;
+123         tables can_off*contributiongroup / expected chisq;
+124        run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+125
+126        *(h);
+127        proc anova data = politics plots=none;
+128         class can_off;
+129         model ind_con = can_off;
+130         means can_off / hovtest welch;
+131        run;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_hw4_natality",
+  "source_file": "homework/HW4/HW4_twu38.sas",
+  "source_blob_sha": "fa8341db0b73a55e9bd17d791861fb7737d9c8c6",
+  "source_commit": "b8b3869547ecd228363aa104f9b413e4a9e5be5d",
+  "notes": "HW4 2007 natality (logistic, clogit, genmod poisson); five CSV extracts replaced by 20 inline mock rows each"
+}

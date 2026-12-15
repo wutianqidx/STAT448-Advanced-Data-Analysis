@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-15T09:45:27.493320Z",
+  "_captured_run_id": "r_5c6d79244d9949f3a17aa2a9ad54bd38",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.FISHY has 30 observations and 5 variables.",
+    "NOTE: There were 30 observations read from the data set WORK.FISHY.",
+    "NOTE: The data set WORK.LOG_FISHY has 30 observations and 6 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

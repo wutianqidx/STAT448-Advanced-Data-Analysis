@@ -1,0 +1,739 @@
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.CRIME2012         Observations          16
+                          Member Type          DATA                   Variables             9
+                          Engine               PARQUET                Indexes               0
+                          Created              12/15/2026 09:47:28    Observation Length    72
+                          Last Modified        12/15/2026 09:47:28    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    113
+Filename            /tmp/work/r_35a400a94f90451abff6635e29cee85e/work/e2806cf3-ed47-4131-ab1a-e85457e44e95/crime2012.par
+                    quet
+Release Created     1.5.141
+Host Created        LINUX
+Inode Number        3704739
+Access Permission   rw-r--r--
+File Size (bytes)   6156
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                            #    Variable       Type    Len
+
+                                            1    agency         Char      8
+                                            3    agg_assault    Num       8
+                                            4    burglary       Num       8
+                                            5    car_theft      Num       8
+                                            6    larceny        Num       8
+                                            7    murder         Num       8
+                                            8    rape           Num       8
+                                            9    robbery        Num       8
+                                            2    state          Char      8
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     2
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations        16
+                                                 Variables            7
+
+                                                   Simple Statistics                                         
+
+                    agg_assault     burglary    car_theft      larceny       murder         rape      robbery
+
+          Mean      256.8125000  418.8750000  187.5625000  1854.562500  4.000000000  38.56250000  136.9375000
+          StD       158.5493483  255.8389793  122.2418198  1094.125341  3.687817783  23.60782003   94.6963348
+
+                                                   Covariance Matrix                                      
+
+                           agg_assault    burglary  car_theft      larceny    murder       rape    robbery
+
+              agg_assault    25137.896   14026.108  10115.179    93348.379   332.533   2125.979   2147.454
+              burglary       14026.108   65453.583  15486.275   188729.475   376.733   3346.208  13531.525
+              car_theft      10115.179   15486.275  14943.063    79866.463   120.400    916.596   1143.104
+              larceny        93348.379  188729.475  79866.463  1197110.263  1156.400  12199.796  74349.371
+              murder           332.533     376.733    120.400     1156.400    13.600     63.467     46.533
+              rape            2125.979    3346.208    916.596    12199.796    63.467    557.329    914.904
+              robbery         2147.454   13531.525   1143.104    74349.371    46.533    914.904   8967.396
+
+                                              Total Variance  1312183.1292
+
+                                      Eigenvalues of the Covariance Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  1245317.07  1210132.08      0.9490      0.9490
+                                   2    35184.99    14424.37      0.0268      0.9759
+                                   3    20760.62    12074.20      0.0158      0.9917
+                                   4     8686.42     6719.78      0.0066      0.9983
+                                   5     1966.64     1704.57      0.0015      0.9998
+                                   6      262.07      256.75      0.0002      1.0000
+                                   7        5.32                  0.0000      1.0000
+
+                                                     Eigenvectors                                   
+
+                                   Prin1     Prin2     Prin3     Prin4     Prin5     Prin6     Prin7
+
+                   agg_assault  0.077480  -.052965  0.866809  0.473508  0.087259  -.089294  -.006057
+                   burglary     0.159280  0.980074  0.011147  0.072302  -.086326  -.035730  -.002161
+                   car_theft    0.066321  0.081732  0.394866  -.805083  0.429867  -.007133  0.002707
+                   larceny      0.980008  -.163654  -.079631  -.016690  -.078034  0.009645  0.000217
+                   murder       0.000988  0.005019  0.011452  0.010281  0.003006  0.099013  0.994949
+                   rape         0.010259  0.037089  0.049828  0.076220  0.105307  0.984463  -.099846
+                   robbery      0.060881  0.042270  -.289213  0.340897  0.884850  -.107863  0.007593
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     3
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations        16
+                                                 Variables            7
+
+                                                   Simple Statistics                                         
+
+                    agg_assault     burglary    car_theft      larceny       murder         rape      robbery
+
+          Mean      256.8125000  418.8750000  187.5625000  1854.562500  4.000000000  38.56250000  136.9375000
+          StD       158.5493483  255.8389793  122.2418198  1094.125341  3.687817783  23.60782003   94.6963348
+
+                                                  Correlation Matrix                                  
+
+                              agg_assault  burglary  car_theft   larceny    murder      rape   robbery
+
+                 agg_assault       1.0000    0.3458     0.5219    0.5381    0.5687    0.5680    0.1430
+                 burglary          0.3458    1.0000     0.4952    0.6742    0.3993    0.5540    0.5585
+                 car_theft         0.5219    0.4952     1.0000    0.5971    0.2671    0.3176    0.0987
+                 larceny           0.5381    0.6742     0.5971    1.0000    0.2866    0.4723    0.7176
+                 murder            0.5687    0.3993     0.2671    0.2866    1.0000    0.7290    0.1332
+                 rape              0.5680    0.5540     0.3176    0.4723    0.7290    1.0000    0.4092
+                 robbery           0.1430    0.5585     0.0987    0.7176    0.1332    0.4092    1.0000
+
+                                     Eigenvalues of the Correlation Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  3.73427840  2.46876499      0.5335      0.5335
+                                   2  1.26551341  0.32259065      0.1808      0.7143
+                                   3  0.94292276  0.44349235      0.1347      0.8490
+                                   4  0.49943041  0.25550185      0.0713      0.9203
+                                   5  0.24392856  0.01858765      0.0348      0.9552
+                                   6  0.22534092  0.13675537      0.0322      0.9873
+                                   7  0.08858554                  0.0127      1.0000
+
+                                                     Eigenvectors                                   
+
+                                   Prin1     Prin2     Prin3     Prin4     Prin5     Prin6     Prin7
+
+                   agg_assault  0.375705  0.384400  -.207831  0.598787  -.457819  -.211812  0.234266
+                   burglary     0.413192  -.248305  0.017612  -.617859  -.598921  -.162319  0.022445
+                   car_theft    0.334829  0.079575  -.712957  -.267080  0.447977  0.060134  0.312438
+                   larceny      0.437610  -.343116  -.197692  0.283198  0.054264  0.240363  -.714680
+                   murder       0.342502  0.499803  0.365978  -.162686  0.023117  0.686012  0.036540
+                   rape         0.413911  0.233874  0.400937  -.080622  0.443858  -.615690  -.175060
+                   robbery      0.309638  -.601681  0.338253  0.274236  0.174709  0.133084  0.551588
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     4
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations        16
+                                                 Variables            7
+
+                                                   Simple Statistics                                         
+
+                    agg_assault     burglary    car_theft      larceny       murder         rape      robbery
+
+          Mean      256.8125000  418.8750000  187.5625000  1854.562500  4.000000000  38.56250000  136.9375000
+          StD       158.5493483  255.8389793  122.2418198  1094.125341  3.687817783  23.60782003   94.6963348
+
+                                                  Correlation Matrix                                  
+
+                              agg_assault  burglary  car_theft   larceny    murder      rape   robbery
+
+                 agg_assault       1.0000    0.3458     0.5219    0.5381    0.5687    0.5680    0.1430
+                 burglary          0.3458    1.0000     0.4952    0.6742    0.3993    0.5540    0.5585
+                 car_theft         0.5219    0.4952     1.0000    0.5971    0.2671    0.3176    0.0987
+                 larceny           0.5381    0.6742     0.5971    1.0000    0.2866    0.4723    0.7176
+                 murder            0.5687    0.3993     0.2671    0.2866    1.0000    0.7290    0.1332
+                 rape              0.5680    0.5540     0.3176    0.4723    0.7290    1.0000    0.4092
+                 robbery           0.1430    0.5585     0.0987    0.7176    0.1332    0.4092    1.0000
+
+                                     Eigenvalues of the Correlation Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  3.73427840  2.46876499      0.5335      0.5335
+                                   2  1.26551341  0.32259065      0.1808      0.7143
+                                   3  0.94292276  0.44349235      0.1347      0.8490
+                                   4  0.49943041  0.25550185      0.0713      0.9203
+                                   5  0.24392856  0.01858765      0.0348      0.9552
+                                   6  0.22534092  0.13675537      0.0322      0.9873
+                                   7  0.08858554                  0.0127      1.0000
+
+                                                     Eigenvectors                                   
+
+                                   Prin1     Prin2     Prin3     Prin4     Prin5     Prin6     Prin7
+
+                   agg_assault  0.375705  0.384400  -.207831  0.598787  -.457819  -.211812  0.234266
+                   burglary     0.413192  -.248305  0.017612  -.617859  -.598921  -.162319  0.022445
+                   car_theft    0.334829  0.079575  -.712957  -.267080  0.447977  0.060134  0.312438
+                   larceny      0.437610  -.343116  -.197692  0.283198  0.054264  0.240363  -.714680
+                   murder       0.342502  0.499803  0.365978  -.162686  0.023117  0.686012  0.036540
+                   rape         0.413911  0.233874  0.400937  -.080622  0.443858  -.615690  -.175060
+                   robbery      0.309638  -.601681  0.338253  0.274236  0.174709  0.133084  0.551588
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     5
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations        16
+                                                 Variables            7
+
+                                                   Simple Statistics                                         
+
+                    agg_assault     burglary    car_theft      larceny       murder         rape      robbery
+
+          Mean      256.8125000  418.8750000  187.5625000  1854.562500  4.000000000  38.56250000  136.9375000
+          StD       158.5493483  255.8389793  122.2418198  1094.125341  3.687817783  23.60782003   94.6963348
+
+                                                  Correlation Matrix                                  
+
+                              agg_assault  burglary  car_theft   larceny    murder      rape   robbery
+
+                 agg_assault       1.0000    0.3458     0.5219    0.5381    0.5687    0.5680    0.1430
+                 burglary          0.3458    1.0000     0.4952    0.6742    0.3993    0.5540    0.5585
+                 car_theft         0.5219    0.4952     1.0000    0.5971    0.2671    0.3176    0.0987
+                 larceny           0.5381    0.6742     0.5971    1.0000    0.2866    0.4723    0.7176
+                 murder            0.5687    0.3993     0.2671    0.2866    1.0000    0.7290    0.1332
+                 rape              0.5680    0.5540     0.3176    0.4723    0.7290    1.0000    0.4092
+                 robbery           0.1430    0.5585     0.0987    0.7176    0.1332    0.4092    1.0000
+
+                                     Eigenvalues of the Correlation Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  3.73427840  2.46876499      0.5335      0.5335
+                                   2  1.26551341  0.32259065      0.1808      0.7143
+                                   3  0.94292276  0.44349235      0.1347      0.8490
+                                   4  0.49943041  0.25550185      0.0713      0.9203
+                                   5  0.24392856  0.01858765      0.0348      0.9552
+                                   6  0.22534092  0.13675537      0.0322      0.9873
+                                   7  0.08858554                  0.0127      1.0000
+
+                                                     Eigenvectors                                   
+
+                                   Prin1     Prin2     Prin3     Prin4     Prin5     Prin6     Prin7
+
+                   agg_assault  0.375705  0.384400  -.207831  0.598787  -.457819  -.211812  0.234266
+                   burglary     0.413192  -.248305  0.017612  -.617859  -.598921  -.162319  0.022445
+                   car_theft    0.334829  0.079575  -.712957  -.267080  0.447977  0.060134  0.312438
+                   larceny      0.437610  -.343116  -.197692  0.283198  0.054264  0.240363  -.714680
+                   murder       0.342502  0.499803  0.365978  -.162686  0.023117  0.686012  0.036540
+                   rape         0.413911  0.233874  0.400937  -.080622  0.443858  -.615690  -.175060
+                   robbery      0.309638  -.601681  0.338253  0.274236  0.174709  0.133084  0.551588
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     6
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations        16
+                                                 Variables            7
+
+                                                   Simple Statistics                                         
+
+                    agg_assault     burglary    car_theft      larceny       murder         rape      robbery
+
+          Mean      256.8125000  418.8750000  187.5625000  1854.562500  4.000000000  38.56250000  136.9375000
+          StD       158.5493483  255.8389793  122.2418198  1094.125341  3.687817783  23.60782003   94.6963348
+
+                                                   Covariance Matrix                                      
+
+                           agg_assault    burglary  car_theft      larceny    murder       rape    robbery
+
+              agg_assault    25137.896   14026.108  10115.179    93348.379   332.533   2125.979   2147.454
+              burglary       14026.108   65453.583  15486.275   188729.475   376.733   3346.208  13531.525
+              car_theft      10115.179   15486.275  14943.063    79866.463   120.400    916.596   1143.104
+              larceny        93348.379  188729.475  79866.463  1197110.263  1156.400  12199.796  74349.371
+              murder           332.533     376.733    120.400     1156.400    13.600     63.467     46.533
+              rape            2125.979    3346.208    916.596    12199.796    63.467    557.329    914.904
+              robbery         2147.454   13531.525   1143.104    74349.371    46.533    914.904   8967.396
+
+                                              Total Variance  1312183.1292
+
+                                      Eigenvalues of the Covariance Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  1245317.07  1210132.08      0.9490      0.9490
+                                   2    35184.99    14424.37      0.0268      0.9759
+                                   3    20760.62    12074.20      0.0158      0.9917
+                                   4     8686.42     6719.78      0.0066      0.9983
+                                   5     1966.64     1704.57      0.0015      0.9998
+                                   6      262.07      256.75      0.0002      1.0000
+                                   7        5.32                  0.0000      1.0000
+
+                                                     Eigenvectors                                   
+
+                                   Prin1     Prin2     Prin3     Prin4     Prin5     Prin6     Prin7
+
+                   agg_assault  0.077480  -.052965  0.866809  0.473508  0.087259  -.089294  -.006057
+                   burglary     0.159280  0.980074  0.011147  0.072302  -.086326  -.035730  -.002161
+                   car_theft    0.066321  0.081732  0.394866  -.805083  0.429867  -.007133  0.002707
+                   larceny      0.980008  -.163654  -.079631  -.016690  -.078034  0.009645  0.000217
+                   murder       0.000988  0.005019  0.011452  0.010281  0.003006  0.099013  0.994949
+                   rape         0.010259  0.037089  0.049828  0.076220  0.105307  0.984463  -.099846
+                   robbery      0.060881  0.042270  -.289213  0.340897  0.884850  -.107863  0.007593
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     7
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations        16
+                                                 Variables            7
+
+                                                   Simple Statistics                                         
+
+                    agg_assault     burglary    car_theft      larceny       murder         rape      robbery
+
+          Mean      256.8125000  418.8750000  187.5625000  1854.562500  4.000000000  38.56250000  136.9375000
+          StD       158.5493483  255.8389793  122.2418198  1094.125341  3.687817783  23.60782003   94.6963348
+
+                                                   Covariance Matrix                                      
+
+                           agg_assault    burglary  car_theft      larceny    murder       rape    robbery
+
+              agg_assault    25137.896   14026.108  10115.179    93348.379   332.533   2125.979   2147.454
+              burglary       14026.108   65453.583  15486.275   188729.475   376.733   3346.208  13531.525
+              car_theft      10115.179   15486.275  14943.063    79866.463   120.400    916.596   1143.104
+              larceny        93348.379  188729.475  79866.463  1197110.263  1156.400  12199.796  74349.371
+              murder           332.533     376.733    120.400     1156.400    13.600     63.467     46.533
+              rape            2125.979    3346.208    916.596    12199.796    63.467    557.329    914.904
+              robbery         2147.454   13531.525   1143.104    74349.371    46.533    914.904   8967.396
+
+                                              Total Variance  1312183.1292
+
+                                      Eigenvalues of the Covariance Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  1245317.07  1210132.08      0.9490      0.9490
+                                   2    35184.99    14424.37      0.0268      0.9759
+                                   3    20760.62    12074.20      0.0158      0.9917
+                                   4     8686.42     6719.78      0.0066      0.9983
+                                   5     1966.64     1704.57      0.0015      0.9998
+                                   6      262.07      256.75      0.0002      1.0000
+                                   7        5.32                  0.0000      1.0000
+
+                                                     Eigenvectors                                   
+
+                                   Prin1     Prin2     Prin3     Prin4     Prin5     Prin6     Prin7
+
+                   agg_assault  0.077480  -.052965  0.866809  0.473508  0.087259  -.089294  -.006057
+                   burglary     0.159280  0.980074  0.011147  0.072302  -.086326  -.035730  -.002161
+                   car_theft    0.066321  0.081732  0.394866  -.805083  0.429867  -.007133  0.002707
+                   larceny      0.980008  -.163654  -.079631  -.016690  -.078034  0.009645  0.000217
+                   murder       0.000988  0.005019  0.011452  0.010281  0.003006  0.099013  0.994949
+                   rape         0.010259  0.037089  0.049828  0.076220  0.105307  0.984463  -.099846
+                   robbery      0.060881  0.042270  -.289213  0.340897  0.884850  -.107863  0.007593
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     8
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations        16
+                                                 Variables            7
+
+                                                   Simple Statistics                                         
+
+                    agg_assault     burglary    car_theft      larceny       murder         rape      robbery
+
+          Mean      256.8125000  418.8750000  187.5625000  1854.562500  4.000000000  38.56250000  136.9375000
+          StD       158.5493483  255.8389793  122.2418198  1094.125341  3.687817783  23.60782003   94.6963348
+
+                                                   Covariance Matrix                                      
+
+                           agg_assault    burglary  car_theft      larceny    murder       rape    robbery
+
+              agg_assault    25137.896   14026.108  10115.179    93348.379   332.533   2125.979   2147.454
+              burglary       14026.108   65453.583  15486.275   188729.475   376.733   3346.208  13531.525
+              car_theft      10115.179   15486.275  14943.063    79866.463   120.400    916.596   1143.104
+              larceny        93348.379  188729.475  79866.463  1197110.263  1156.400  12199.796  74349.371
+              murder           332.533     376.733    120.400     1156.400    13.600     63.467     46.533
+              rape            2125.979    3346.208    916.596    12199.796    63.467    557.329    914.904
+              robbery         2147.454   13531.525   1143.104    74349.371    46.533    914.904   8967.396
+
+                                              Total Variance  1312183.1292
+
+                                      Eigenvalues of the Covariance Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  1245317.07  1210132.08      0.9490      0.9490
+                                   2    35184.99    14424.37      0.0268      0.9759
+                                   3    20760.62    12074.20      0.0158      0.9917
+                                   4     8686.42     6719.78      0.0066      0.9983
+                                   5     1966.64     1704.57      0.0015      0.9998
+                                   6      262.07      256.75      0.0002      1.0000
+                                   7        5.32                  0.0000      1.0000
+
+                                                     Eigenvectors                                   
+
+                                   Prin1     Prin2     Prin3     Prin4     Prin5     Prin6     Prin7
+
+                   agg_assault  0.077480  -.052965  0.866809  0.473508  0.087259  -.089294  -.006057
+                   burglary     0.159280  0.980074  0.011147  0.072302  -.086326  -.035730  -.002161
+                   car_theft    0.066321  0.081732  0.394866  -.805083  0.429867  -.007133  0.002707
+                   larceny      0.980008  -.163654  -.079631  -.016690  -.078034  0.009645  0.000217
+                   murder       0.000988  0.005019  0.011452  0.010281  0.003006  0.099013  0.994949
+                   rape         0.010259  0.037089  0.049828  0.076220  0.105307  0.984463  -.099846
+                   robbery      0.060881  0.042270  -.289213  0.340897  0.884850  -.107863  0.007593
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     9
+
+                                                 The CLUSTER Procedure
+                                            Average Linkage Cluster Analysis
+
+                                          Eigenvalues of the Covariance Matrix
+
+                                      Eigenvalue      Difference    Proportion    Cumulative
+
+                             1  1245317.07060829  1210132.08191597        0.9490        0.9490
+                               2  35184.98869232  14424.36819982        0.0268        0.9759
+                               3  20760.62049250  12074.20058351        0.0158        0.9917
+                               4   8686.41990899   6719.78365199        0.0066        0.9983
+                               5   1966.63625700   1704.56638200        0.0015        0.9998
+                               6    262.06987500    256.74654244        0.0002        1.0000
+                               7      5.32333256                        0.0000        1.0000
+
+                              Root-Mean-Square Total-Sample Standard Deviation    432.9604
+                                                            
+                               Root-Mean-Square Distance Between Observations    1619.99
+
+                                                    Cluster History
+
+   NCL    --------Clusters Joined--------    FREQ    SPRSQ      RSQ      ERSQ         CCC       PSF        PST2    Norm RMS Dist  Tie
+
+    15    OB14              OB15            2    0.0002    0.9998      0.9998     -0.8077    324.1325           .           0.0575     
+    14    OB10              CL15            3    0.0007    0.9991      0.9992     -0.9746    162.0666      3.3045            0.095     
+    13    OB5               OB7             2    0.0007    0.9984      0.9982      0.5787    153.8795           .           0.1005     
+    12    OB3               OB16            2    0.0008    0.9976      0.9966      1.7243    151.5807           .           0.1076     
+    11    OB4               OB6             2    0.0022    0.9954      0.9944      0.9787    108.6041           .           0.1812     
+    10    OB2               OB8             2    0.0029    0.9925      0.9915      0.5026     87.9889           .           0.2099     
+     9    CL14              OB12            4    0.0066    0.9859      0.9877     -0.5516     60.9714     13.9780            0.262     
+     8    OB1               CL13            3    0.0065    0.9794      0.9826     -0.7032     54.2409      9.6303           0.2748     
+     7    CL12              OB11            3    0.0096    0.9698      0.9760     -0.9504     48.0895     12.4650           0.3332     
+     6    CL11              OB9             3    0.0092    0.9605      0.9670     -0.7443     48.6868      4.2062           0.3344     
+     5    CL10              OB13            3    0.0114    0.9491      0.9541     -0.3044     51.3244      3.8808           0.3731     
+     4    CL8               CL5             6    0.0238    0.9254      0.9320     -0.2874     49.5879      4.4265           0.4155     
+     3    CL4               CL7             9    0.0664    0.8590      0.8858     -0.6876     39.5959      8.3453           0.5757     
+     2    CL6               CL9             7    0.0831    0.7759      0.7502      0.4320     48.4683     21.8972           0.6374     
+     1    CL3               CL2            16    0.7759    0.0000      0.0000      0.0000           .     48.4683           1.2996     
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026    10
+
+
+               Cluster Dendrogram
+
+         O O O O O O O O O O O O O O O O
+         B B B B B B B B B B B B B B B B
+         1 5 7 2 8 1 3 1 1 4 6 9 1 1 1 1
+                   3   6 1       0 4 5 2
+
+1.2996 + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXX XXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXX XXXXXXX
+       | XXXXXXXXXXX XXXXX XXXXX XXXXXXX
+       | XXXXXXXXXXX XXXXX XXXXX XXXXXXX
+       + XXXXXXXXXXX XXXXX XXXXX XXXXXXX
+       | XXXXX XXXXX XXXXX XXXXX XXXXXXX
+       | XXXXX XXX . XXXXX XXXXX XXXXXXX
+       | XXXXX XXX . XXX . XXX . XXXXXXX
+       | XXXXX XXX . XXX . XXX . XXXXXXX
+       + . XXX XXX . XXX . XXX . XXXXX .
+       | . XXX . . . XXX . XXX . XXXXX .
+       | . XXX . . . XXX . . . . XXXXX .
+       | . XXX . . . XXX . . . . XXXXX .
+       | . . . . . . . . . . . . . XXX .
+     0 + . . . . . . . . . . . . . . . .
+
+Merge Distance
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026    11
+
+                    agg_                  car_
+ Obs    _NAME_    assault    burglary    theft    larceny    murder    rape    robbery    state    CLUSTER    CLUSNAME
+
+   1     OB14        34         112        47        393        0        3        38       FL         1         CL9
+   2     OB15        40          99        70        306        0        6        19       PA         1         CL9
+   3     OB10        78          52        42        221        1       12        18       NE         1         CL9
+   4     OB12       245         256       229        572        7       59        86       TX         1         CL9
+   5     OB5        315         446       112       3277        0       43       255       WI         2         CL4
+   6     OB7        324         375       247       3272        3       44       311       IA         2         CL4
+   7     OB2        286         235       355       2710        5       17        97       IN         2         CL4
+   8     OB8        255         568       380       2749        4       50       120       MO         2         CL4
+   9     OB1        349         797       186       3082       10       47       219       IL         2         CL4
+  10     OB13       202         968       393       2674        0       31       193       NY         2         CL4
+  11     OB3        558         492       281       2291        9       78        47       OH         3         CL7
+  12     OB16       552         473       263       2139        7       61       126       GA         3         CL7
+  13     OB11       163         691        88       2078       10       73       271       CA         3         CL7
+  14     OB4        275         229        80       1123        1       15       169       MI         4         CL6
+  15     OB6        354         459       161       1188        5       26        42       MN         4         CL6
+  16     OB9         79         450        67       1598        2       52       180       KS         4         CL6
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026    12
+
+------------------------------------------------------ CLUSTER=1 -------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+                    Variable       N            Mean         Std Dev         Minimum         Maximum
+                    --------------------------------------------------------------------------------
+                    agg_assault    4      99.2500000      99.1005382      34.0000000     245.0000000
+                    burglary       4     129.7500000      88.0241444      52.0000000     256.0000000
+                    car_theft      4      97.0000000      88.8406814      42.0000000     229.0000000
+                    larceny        4     373.0000000     150.1044081     221.0000000     572.0000000
+                    murder         4       2.0000000       3.3665016       0.0000000       7.0000000
+                    rape           4      20.0000000      26.2678511       3.0000000      59.0000000
+                    robbery        4      40.2500000      31.8577568      18.0000000      86.0000000
+                    --------------------------------------------------------------------------------
+
+
+------------------------------------------------------ CLUSTER=2 -------------------------------------------------------
+
+                    Variable       N            Mean         Std Dev         Minimum         Maximum
+                    --------------------------------------------------------------------------------
+                    agg_assault    6     288.5000000      53.3544750     202.0000000     349.0000000
+                    burglary       6     564.8333333     274.0083332     235.0000000     968.0000000
+                    car_theft      6     278.8333333     115.3558263     112.0000000     393.0000000
+                    larceny        6    2960.6666667     283.3836034    2674.0000000    3277.0000000
+                    murder         6       3.6666667       3.7237973       0.0000000      10.0000000
+                    rape           6      38.6666667      12.4365054      17.0000000      50.0000000
+                    robbery        6     199.1666667      80.9454549      97.0000000     311.0000000
+                    --------------------------------------------------------------------------------
+
+
+------------------------------------------------------ CLUSTER=3 -------------------------------------------------------
+
+                    Variable       N            Mean         Std Dev         Minimum         Maximum
+                    --------------------------------------------------------------------------------
+                    agg_assault    3     424.3333333     226.3411879     163.0000000     558.0000000
+                    burglary       3     552.0000000     120.7518116     473.0000000     691.0000000
+                    car_theft      3     210.6666667     106.6130073      88.0000000     281.0000000
+                    larceny        3    2169.3333333     109.6919930    2078.0000000    2291.0000000
+                    murder         3       8.6666667       1.5275252       7.0000000      10.0000000
+                    rape           3      70.6666667       8.7368949      61.0000000      78.0000000
+                    robbery        3     148.0000000     113.6089785      47.0000000     271.0000000
+                    --------------------------------------------------------------------------------
+
+
+------------------------------------------------------ CLUSTER=4 -------------------------------------------------------
+
+                    Variable       N            Mean         Std Dev         Minimum         Maximum
+                    --------------------------------------------------------------------------------
+                    agg_assault    3     236.0000000     141.5874288      79.0000000     354.0000000
+                    burglary       3     379.3333333     130.2702320     229.0000000     459.0000000
+                    car_theft      3     102.6666667      50.9345986      67.0000000     161.0000000
+                    larceny        3    1303.0000000     257.5364052    1123.0000000    1598.0000000
+                    murder         3       2.6666667       2.0816660       1.0000000       5.0000000
+                    rape           3      31.0000000      19.0000000      15.0000000      52.0000000
+                    robbery        3     130.3333333      76.6963711      42.0000000     180.0000000
+                    --------------------------------------------------------------------------------
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026    13
+
+                                                 The CLUSTER Procedure
+                                            Average Linkage Cluster Analysis
+
+                                          Eigenvalues of the Covariance Matrix
+
+                                      Eigenvalue      Difference    Proportion    Cumulative
+
+                             1  1245317.07060829  1210132.08191597        0.9490        0.9490
+                               2  35184.98869232  14424.36819982        0.0268        0.9759
+                               3  20760.62049250  12074.20058351        0.0158        0.9917
+                               4   8686.41990899   6719.78365199        0.0066        0.9983
+                               5   1966.63625700   1704.56638200        0.0015        0.9998
+                               6    262.06987500    256.74654244        0.0002        1.0000
+                               7      5.32333256                        0.0000        1.0000
+
+                                The data have been standardized to mean 0 and variance 1
+                                 Root-Mean-Square Total-Sample Standard Deviation    1
+                                                            
+                               Root-Mean-Square Distance Between Observations    3.741657
+
+                                                    Cluster History
+
+   NCL    --------Clusters Joined--------    FREQ    SPRSQ      RSQ      ERSQ         CCC       PSF        PST2    Norm RMS Dist  Tie
+
+    15    OB14              OB15            2    0.0005    0.9995      0.9989      4.8656    146.7812           .           0.0854     
+    14    OB10              CL15            3    0.0021    0.9974      0.9953      3.4307     59.5319      4.2994           0.1592     
+    13    OB3               OB16            2    0.0074    0.9900      0.9891      0.4994     24.7756           .           0.3334     
+    12    OB5               OB7             2    0.0110    0.9790      0.9800     -0.2944     16.9484           .           0.4065     
+    11    OB2               OB8             2    0.0184    0.9606      0.9678     -1.1798     12.1919           .           0.5252     
+    10    OB6               OB12            2    0.0200    0.9406      0.9519     -1.2580     10.5642           .           0.5472     
+     9    OB1               OB11            2    0.0217    0.9190      0.9318     -1.0577      9.9257           .           0.5699     
+     8    OB4               OB9             2    0.0239    0.8951      0.9067     -0.7460      9.7512           .           0.5987     
+     7    CL8               CL10            4    0.0455    0.8496      0.8755     -1.2544      8.4723      2.0754           0.7112     
+     6    CL11              OB13            3    0.0472    0.8024      0.8365     -1.3257      8.1212      2.5660           0.7745     
+     5    CL6               CL12            5    0.0721    0.7303      0.7865     -1.5270      7.4447      2.8257             0.81     
+     4    CL7               CL14            7    0.1144    0.6158      0.7199     -2.2913      6.4126      6.2212           0.8213     
+     3    CL9               CL13            4    0.0875    0.5283      0.6229     -1.5769      7.2808      6.0224           0.8749     
+     2    CL3               CL5             9    0.1334    0.3950      0.4646     -0.8654      9.1387      3.5188           0.9444     
+     1    CL2               CL4            16    0.3950    0.0000      0.0000      0.0000           .      9.1387           1.1426     
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026    14
+
+
+               Cluster Dendrogram
+
+         O O O O O O O O O O O O O O O O
+         B B B B B B B B B B B B B B B B
+         1 1 3 1 2 8 1 5 7 4 9 6 1 1 1 1
+           1   6     3           2 0 4 5
+
+1.1426 + XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       + XXXXXXXXXXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXX XXXXXXXXX XXXXXXXXXXXXX
+       | XXXXXXX XXXXXXXXX XXXXXXXXXXXXX
+       | XXX XXX XXXXXXXXX XXXXXXXXXXXXX
+       | XXX XXX XXXXXXXXX XXXXXXX XXXXX
+       + XXX XXX XXXXX XXX XXXXXXX XXXXX
+       | XXX XXX XXX . XXX XXXXXXX XXXXX
+       | XXX XXX XXX . XXX XXX XXX XXXXX
+       | XXX XXX XXX . XXX XXX XXX XXXXX
+       | XXX XXX XXX . XXX XXX XXX XXXXX
+       + XXX XXX XXX . XXX . . XXX XXXXX
+       | . . XXX XXX . XXX . . XXX XXXXX
+       | . . XXX . . . XXX . . . . XXXXX
+       | . . XXX . . . XXX . . . . XXXXX
+       | . . XXX . . . XXX . . . . XXXXX
+       + . . XXX . . . . . . . . . XXXXX
+       | . . XXX . . . . . . . . . XXXXX
+       | . . . . . . . . . . . . . XXXXX
+       | . . . . . . . . . . . . . XXXXX
+       | . . . . . . . . . . . . . XXXXX
+       + . . . . . . . . . . . . . XXXXX
+       | . . . . . . . . . . . . . XXXXX
+       | . . . . . . . . . . . . . . XXX
+       | . . . . . . . . . . . . . . XXX
+       | . . . . . . . . . . . . . . . .
+     0 + . . . . . . . . . . . . . . . .
+
+Merge Distance
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026    15
+
+                    agg_                  car_
+ Obs    _NAME_    assault    burglary    theft    larceny    murder    rape    robbery    state    CLUSTER    CLUSNAME
+
+   1     OB14        34         112        47        393        0        3        38       FL         1         CL4
+   2     OB15        40          99        70        306        0        6        19       PA         1         CL4
+   3     OB10        78          52        42        221        1       12        18       NE         1         CL4
+   4     OB6        354         459       161       1188        5       26        42       MN         1         CL4
+   5     OB12       245         256       229        572        7       59        86       TX         1         CL4
+   6     OB4        275         229        80       1123        1       15       169       MI         1         CL4
+   7     OB9         79         450        67       1598        2       52       180       KS         1         CL4
+   8     OB3        558         492       281       2291        9       78        47       OH         2         CL13
+   9     OB16       552         473       263       2139        7       61       126       GA         2         CL13
+  10     OB5        315         446       112       3277        0       43       255       WI         3         CL5
+  11     OB7        324         375       247       3272        3       44       311       IA         3         CL5
+  12     OB2        286         235       355       2710        5       17        97       IN         3         CL5
+  13     OB8        255         568       380       2749        4       50       120       MO         3         CL5
+  14     OB13       202         968       393       2674        0       31       193       NY         3         CL5
+  15     OB1        349         797       186       3082       10       47       219       IL         4         CL9
+  16     OB11       163         691        88       2078       10       73       271       CA         4         CL9
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026    16
+
+------------------------------------------------------ CLUSTER=1 -------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+                    Variable       N            Mean         Std Dev         Minimum         Maximum
+                    --------------------------------------------------------------------------------
+                    agg_assault    7     157.8571429     130.1376561      34.0000000     354.0000000
+                    burglary       7     236.7142857     165.3135549      52.0000000     459.0000000
+                    car_theft      7      99.4285714      69.4282775      42.0000000     229.0000000
+                    larceny        7     771.5714286     529.6114479     221.0000000    1598.0000000
+                    murder         7       2.2857143       2.6903708       0.0000000       7.0000000
+                    rape           7      24.7142857      22.3585501       3.0000000      59.0000000
+                    robbery        7      78.8571429      69.1867728      18.0000000     180.0000000
+                    --------------------------------------------------------------------------------
+
+
+------------------------------------------------------ CLUSTER=2 -------------------------------------------------------
+
+                    Variable       N            Mean         Std Dev         Minimum         Maximum
+                    --------------------------------------------------------------------------------
+                    agg_assault    2     555.0000000       4.2426407     552.0000000     558.0000000
+                    burglary       2     482.5000000      13.4350288     473.0000000     492.0000000
+                    car_theft      2     272.0000000      12.7279221     263.0000000     281.0000000
+                    larceny        2    2215.0000000     107.4802307    2139.0000000    2291.0000000
+                    murder         2       8.0000000       1.4142136       7.0000000       9.0000000
+                    rape           2      69.5000000      12.0208153      61.0000000      78.0000000
+                    robbery        2      86.5000000      55.8614357      47.0000000     126.0000000
+                    --------------------------------------------------------------------------------
+
+
+------------------------------------------------------ CLUSTER=3 -------------------------------------------------------
+
+                    Variable       N            Mean         Std Dev         Minimum         Maximum
+                    --------------------------------------------------------------------------------
+                    agg_assault    5     276.4000000      49.6014113     202.0000000     324.0000000
+                    burglary       5     518.4000000     278.7118584     235.0000000     968.0000000
+                    car_theft      5     297.4000000     118.5255247     112.0000000     393.0000000
+                    larceny        5    2936.4000000     309.7842798    2674.0000000    3277.0000000
+                    murder         5       2.4000000       2.3021729       0.0000000       5.0000000
+                    rape           5      37.0000000      13.1339255      17.0000000      50.0000000
+                    robbery        5     195.2000000      89.8454228      97.0000000     311.0000000
+                    --------------------------------------------------------------------------------
+
+
+------------------------------------------------------ CLUSTER=4 -------------------------------------------------------
+
+                    Variable       N            Mean         Std Dev         Minimum         Maximum
+                    --------------------------------------------------------------------------------
+                    agg_assault    2     256.0000000     131.5218613     163.0000000     349.0000000
+                    burglary       2     744.0000000      74.9533188     691.0000000     797.0000000
+                    car_theft      2     137.0000000      69.2964646      88.0000000     186.0000000
+                    larceny        2    2580.0000000     709.9352083    2078.0000000    3082.0000000
+                    murder         2      10.0000000       0.0000000      10.0000000      10.0000000
+                    rape           2      60.0000000      18.3847763      47.0000000      73.0000000
+                    robbery        2     245.0000000      36.7695526     219.0000000     271.0000000
+                    --------------------------------------------------------------------------------
+

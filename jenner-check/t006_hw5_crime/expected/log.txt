@@ -1,0 +1,333 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data crime2012;
+5           infile cards dsd firstobs=2;
+6           input agency $ state $ month agg_assault burglary car_theft larceny murder rape robbery;
+7           if month >= 12;
+8           drop month;
+9          cards;
+43         ;
+44         run;
+
+NOTE: The data set WORK.CRIME2012 has 16 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45         proc contents data=crime2012;
+46         run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+47         proc princomp data=crime2012 plots(ncomp=2)=score(ellipse) cov;
+48         run;
+NOTE: Eigenvalues of the Covariance Matrix:
+NOTE:   Prin1: Eigenvalue=1245317.070608  Proportion=0.9490  Cumulative=0.9490
+NOTE:   Prin2: Eigenvalue=35184.988692  Proportion=0.0268  Cumulative=0.9759
+NOTE:   Prin3: Eigenvalue=20760.620492  Proportion=0.0158  Cumulative=0.9917
+NOTE:   Prin4: Eigenvalue=8686.419909  Proportion=0.0066  Cumulative=0.9983
+NOTE:   Prin5: Eigenvalue=1966.636257  Proportion=0.0015  Cumulative=0.9998
+NOTE:   Prin6: Eigenvalue=262.069875  Proportion=0.0002  Cumulative=1.0000
+NOTE:   Prin7: Eigenvalue=5.323333  Proportion=0.0000  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6      Prin7
+NOTE:   agg_assault     0.077480   -0.052965    0.866809    0.473508    0.087259   -0.089294   -0.006057
+NOTE:   burglary        0.159280    0.980074    0.011147    0.072302   -0.086326   -0.035730   -0.002161
+NOTE:   car_theft       0.066321    0.081732    0.394866   -0.805083    0.429867   -0.007133    0.002707
+NOTE:   larceny         0.980008   -0.163654   -0.079631   -0.016690   -0.078034    0.009645    0.000217
+NOTE:   murder          0.000988    0.005019    0.011452    0.010281    0.003006    0.099013    0.994949
+NOTE:   rape            0.010259    0.037089    0.049828    0.076220    0.105307    0.984463   -0.099846
+NOTE:   robbery         0.060881    0.042270   -0.289213    0.340897    0.884850   -0.107863    0.007593
+NOTE: Number of Observations: 16
+NOTE: Analysis based on Covariance Matrix
+NOTE: PROCEDURE PRINCOMP used (Total process time):
+      real time           0.26 seconds
+      cpu time            0.25 seconds
+      
+
+49
+50         *1;
+51         proc princomp data=crime2012;
+52         id state;
+53         run;
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=3.734278  Proportion=0.5335  Cumulative=0.5335
+NOTE:   Prin2: Eigenvalue=1.265513  Proportion=0.1808  Cumulative=0.7143
+NOTE:   Prin3: Eigenvalue=0.942923  Proportion=0.1347  Cumulative=0.8490
+NOTE:   Prin4: Eigenvalue=0.499430  Proportion=0.0713  Cumulative=0.9203
+NOTE:   Prin5: Eigenvalue=0.243929  Proportion=0.0348  Cumulative=0.9552
+NOTE:   Prin6: Eigenvalue=0.225341  Proportion=0.0322  Cumulative=0.9873
+NOTE:   Prin7: Eigenvalue=0.088586  Proportion=0.0127  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6      Prin7
+NOTE:   agg_assault     0.375705    0.384400   -0.207831    0.598787   -0.457819   -0.211812    0.234266
+NOTE:   burglary        0.413192   -0.248305    0.017612   -0.617859   -0.598921   -0.162319    0.022445
+NOTE:   car_theft       0.334829    0.079575   -0.712957   -0.267080    0.447977    0.060134    0.312438
+NOTE:   larceny         0.437610   -0.343116   -0.197692    0.283198    0.054264    0.240363   -0.714680
+NOTE:   murder          0.342502    0.499803    0.365978   -0.162686    0.023117    0.686012    0.036540
+NOTE:   rape            0.413911    0.233874    0.400937   -0.080622    0.443858   -0.615690   -0.175060
+NOTE:   robbery         0.309638   -0.601681    0.338253    0.274236    0.174709    0.133084    0.551588
+NOTE: Number of Observations: 16
+NOTE: Analysis based on Correlation Matrix
+NOTE: PROCEDURE PRINCOMP used (Total process time):
+      real time           0.10 seconds
+      cpu time            0.10 seconds
+      
+
+54
+55         *2;
+56         proc princomp data=crime2012 plots(ncomp=2)=all;
+57         id state;
+58         run;
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=3.734278  Proportion=0.5335  Cumulative=0.5335
+NOTE:   Prin2: Eigenvalue=1.265513  Proportion=0.1808  Cumulative=0.7143
+NOTE:   Prin3: Eigenvalue=0.942923  Proportion=0.1347  Cumulative=0.8490
+NOTE:   Prin4: Eigenvalue=0.499430  Proportion=0.0713  Cumulative=0.9203
+NOTE:   Prin5: Eigenvalue=0.243929  Proportion=0.0348  Cumulative=0.9552
+NOTE:   Prin6: Eigenvalue=0.225341  Proportion=0.0322  Cumulative=0.9873
+NOTE:   Prin7: Eigenvalue=0.088586  Proportion=0.0127  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6      Prin7
+NOTE:   agg_assault     0.375705    0.384400   -0.207831    0.598787   -0.457819   -0.211812    0.234266
+NOTE:   burglary        0.413192   -0.248305    0.017612   -0.617859   -0.598921   -0.162319    0.022445
+NOTE:   car_theft       0.334829    0.079575   -0.712957   -0.267080    0.447977    0.060134    0.312438
+NOTE:   larceny         0.437610   -0.343116   -0.197692    0.283198    0.054264    0.240363   -0.714680
+NOTE:   murder          0.342502    0.499803    0.365978   -0.162686    0.023117    0.686012    0.036540
+NOTE:   rape            0.413911    0.233874    0.400937   -0.080622    0.443858   -0.615690   -0.175060
+NOTE:   robbery         0.309638   -0.601681    0.338253    0.274236    0.174709    0.133084    0.551588
+NOTE: Number of Observations: 16
+NOTE: Analysis based on Correlation Matrix
+NOTE: PROCEDURE PRINCOMP used (Total process time):
+      real time           0.51 seconds
+      cpu time            0.51 seconds
+      
+
+59
+60         *3;
+61         proc princomp data=crime2012 plots(ncomp=2)=score(ellipse);
+62         id state;
+63         run;
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=3.734278  Proportion=0.5335  Cumulative=0.5335
+NOTE:   Prin2: Eigenvalue=1.265513  Proportion=0.1808  Cumulative=0.7143
+NOTE:   Prin3: Eigenvalue=0.942923  Proportion=0.1347  Cumulative=0.8490
+NOTE:   Prin4: Eigenvalue=0.499430  Proportion=0.0713  Cumulative=0.9203
+NOTE:   Prin5: Eigenvalue=0.243929  Proportion=0.0348  Cumulative=0.9552
+NOTE:   Prin6: Eigenvalue=0.225341  Proportion=0.0322  Cumulative=0.9873
+NOTE:   Prin7: Eigenvalue=0.088586  Proportion=0.0127  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6      Prin7
+NOTE:   agg_assault     0.375705    0.384400   -0.207831    0.598787   -0.457819   -0.211812    0.234266
+NOTE:   burglary        0.413192   -0.248305    0.017612   -0.617859   -0.598921   -0.162319    0.022445
+NOTE:   car_theft       0.334829    0.079575   -0.712957   -0.267080    0.447977    0.060134    0.312438
+NOTE:   larceny         0.437610   -0.343116   -0.197692    0.283198    0.054264    0.240363   -0.714680
+NOTE:   murder          0.342502    0.499803    0.365978   -0.162686    0.023117    0.686012    0.036540
+NOTE:   rape            0.413911    0.233874    0.400937   -0.080622    0.443858   -0.615690   -0.175060
+NOTE:   robbery         0.309638   -0.601681    0.338253    0.274236    0.174709    0.133084    0.551588
+NOTE: Number of Observations: 16
+NOTE: Analysis based on Correlation Matrix
+NOTE: PROCEDURE PRINCOMP used (Total process time):
+      real time           0.20 seconds
+      cpu time            0.20 seconds
+      
+
+64
+65         *4;
+66         proc princomp data=crime2012 cov;
+67         id state;
+68         run;
+NOTE: Eigenvalues of the Covariance Matrix:
+NOTE:   Prin1: Eigenvalue=1245317.070608  Proportion=0.9490  Cumulative=0.9490
+NOTE:   Prin2: Eigenvalue=35184.988692  Proportion=0.0268  Cumulative=0.9759
+NOTE:   Prin3: Eigenvalue=20760.620492  Proportion=0.0158  Cumulative=0.9917
+NOTE:   Prin4: Eigenvalue=8686.419909  Proportion=0.0066  Cumulative=0.9983
+NOTE:   Prin5: Eigenvalue=1966.636257  Proportion=0.0015  Cumulative=0.9998
+NOTE:   Prin6: Eigenvalue=262.069875  Proportion=0.0002  Cumulative=1.0000
+NOTE:   Prin7: Eigenvalue=5.323333  Proportion=0.0000  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6      Prin7
+NOTE:   agg_assault     0.077480   -0.052965    0.866809    0.473508    0.087259   -0.089294   -0.006057
+NOTE:   burglary        0.159280    0.980074    0.011147    0.072302   -0.086326   -0.035730   -0.002161
+NOTE:   car_theft       0.066321    0.081732    0.394866   -0.805083    0.429867   -0.007133    0.002707
+NOTE:   larceny         0.980008   -0.163654   -0.079631   -0.016690   -0.078034    0.009645    0.000217
+NOTE:   murder          0.000988    0.005019    0.011452    0.010281    0.003006    0.099013    0.994949
+NOTE:   rape            0.010259    0.037089    0.049828    0.076220    0.105307    0.984463   -0.099846
+NOTE:   robbery         0.060881    0.042270   -0.289213    0.340897    0.884850   -0.107863    0.007593
+NOTE: Number of Observations: 16
+NOTE: Analysis based on Covariance Matrix
+NOTE: PROCEDURE PRINCOMP used (Total process time):
+      real time           0.10 seconds
+      cpu time            0.10 seconds
+      
+
+69
+70         *5;
+71         proc princomp data=crime2012 plots(ncomp=2)=all cov;
+72         id state;
+73         run;
+NOTE: Eigenvalues of the Covariance Matrix:
+NOTE:   Prin1: Eigenvalue=1245317.070608  Proportion=0.9490  Cumulative=0.9490
+NOTE:   Prin2: Eigenvalue=35184.988692  Proportion=0.0268  Cumulative=0.9759
+NOTE:   Prin3: Eigenvalue=20760.620492  Proportion=0.0158  Cumulative=0.9917
+NOTE:   Prin4: Eigenvalue=8686.419909  Proportion=0.0066  Cumulative=0.9983
+NOTE:   Prin5: Eigenvalue=1966.636257  Proportion=0.0015  Cumulative=0.9998
+NOTE:   Prin6: Eigenvalue=262.069875  Proportion=0.0002  Cumulative=1.0000
+NOTE:   Prin7: Eigenvalue=5.323333  Proportion=0.0000  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6      Prin7
+NOTE:   agg_assault     0.077480   -0.052965    0.866809    0.473508    0.087259   -0.089294   -0.006057
+NOTE:   burglary        0.159280    0.980074    0.011147    0.072302   -0.086326   -0.035730   -0.002161
+NOTE:   car_theft       0.066321    0.081732    0.394866   -0.805083    0.429867   -0.007133    0.002707
+NOTE:   larceny         0.980008   -0.163654   -0.079631   -0.016690   -0.078034    0.009645    0.000217
+NOTE:   murder          0.000988    0.005019    0.011452    0.010281    0.003006    0.099013    0.994949
+NOTE:   rape            0.010259    0.037089    0.049828    0.076220    0.105307    0.984463   -0.099846
+NOTE:   robbery         0.060881    0.042270   -0.289213    0.340897    0.884850   -0.107863    0.007593
+NOTE: Number of Observations: 16
+NOTE: Analysis based on Covariance Matrix
+NOTE: PROCEDURE PRINCOMP used (Total process time):
+      real time           0.46 seconds
+      cpu time            0.46 seconds
+      
+
+74
+75         *6;
+76         proc princomp data=crime2012 plots(ncomp=2)=score(ellipse) cov;
+77         id state;
+78         run;
+NOTE: Eigenvalues of the Covariance Matrix:
+NOTE:   Prin1: Eigenvalue=1245317.070608  Proportion=0.9490  Cumulative=0.9490
+NOTE:   Prin2: Eigenvalue=35184.988692  Proportion=0.0268  Cumulative=0.9759
+NOTE:   Prin3: Eigenvalue=20760.620492  Proportion=0.0158  Cumulative=0.9917
+NOTE:   Prin4: Eigenvalue=8686.419909  Proportion=0.0066  Cumulative=0.9983
+NOTE:   Prin5: Eigenvalue=1966.636257  Proportion=0.0015  Cumulative=0.9998
+NOTE:   Prin6: Eigenvalue=262.069875  Proportion=0.0002  Cumulative=1.0000
+NOTE:   Prin7: Eigenvalue=5.323333  Proportion=0.0000  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6      Prin7
+NOTE:   agg_assault     0.077480   -0.052965    0.866809    0.473508    0.087259   -0.089294   -0.006057
+NOTE:   burglary        0.159280    0.980074    0.011147    0.072302   -0.086326   -0.035730   -0.002161
+NOTE:   car_theft       0.066321    0.081732    0.394866   -0.805083    0.429867   -0.007133    0.002707
+NOTE:   larceny         0.980008   -0.163654   -0.079631   -0.016690   -0.078034    0.009645    0.000217
+NOTE:   murder          0.000988    0.005019    0.011452    0.010281    0.003006    0.099013    0.994949
+NOTE:   rape            0.010259    0.037089    0.049828    0.076220    0.105307    0.984463   -0.099846
+NOTE:   robbery         0.060881    0.042270   -0.289213    0.340897    0.884850   -0.107863    0.007593
+NOTE: Number of Observations: 16
+NOTE: Analysis based on Covariance Matrix
+NOTE: PROCEDURE PRINCOMP used (Total process time):
+      real time           0.18 seconds
+      cpu time            0.18 seconds
+      
+
+79
+80         *8;
+81         proc cluster data = crime2012 method = average
+82         ccc pseudo outtree = crime2012_tree plots = all PLOTS(MAXPOINTS=500);
+83         var agg_assault--robbery;
+84         copy state;
+85         run;
+NOTE: PROC CLUSTER: 7 variables clustered using Average method
+NOTE: PROCEDURE CLUSTER used (Total process time):
+      real time           0.24 seconds
+      cpu time            0.24 seconds
+      
+
+86
+87         *9;
+88         proc tree data = crime2012_tree out = crime2012_tree1 n = 4;
+89         copy agg_assault--robbery state;
+90         run;
+NOTE: PROCEDURE TREE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+91
+92         proc sort data = crime2012_tree1;
+93         by cluster;
+94         run;
+NOTE: There were 16 observations read from the data set WORK.CRIME2012_TREE1.
+NOTE: The data set WORK.CRIME2012_TREE1 has 16 observations and 11 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+      
+
+95
+96         proc print data=crime2012_tree1;
+97         run;
+
+NOTE: There were 16 observations read from the data set WORK.CRIME2012_TREE1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+98
+99         proc means data = crime2012_tree1;
+100        var agg_assault--robbery;
+101        by cluster;
+102        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+103
+104        *10;
+105        proc cluster data = crime2012 method = average
+106        ccc pseudo outtree = crime2012_tree2 plots = all std PLOTS(MAXPOINTS=500);
+107        var agg_assault--robbery;
+108        copy state;
+109        run;
+NOTE: PROC CLUSTER: 7 variables clustered using Average method
+NOTE: PROCEDURE CLUSTER used (Total process time):
+      real time           0.24 seconds
+      cpu time            0.24 seconds
+      
+
+110
+111        proc tree data = crime2012_tree2 out = crime2012_tree3 n = 4;
+112        copy agg_assault--robbery state;
+113        run;
+NOTE: PROCEDURE TREE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+114
+115        proc sort data = crime2012_tree3;
+116        by cluster;
+117        run;
+NOTE: There were 16 observations read from the data set WORK.CRIME2012_TREE3.
+NOTE: The data set WORK.CRIME2012_TREE3 has 16 observations and 11 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+118
+119        proc print data=crime2012_tree3;
+120        run;
+
+NOTE: There were 16 observations read from the data set WORK.CRIME2012_TREE3.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+121
+122        proc means data = crime2012_tree3;
+123        var agg_assault--robbery;
+124        by cluster;
+125        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

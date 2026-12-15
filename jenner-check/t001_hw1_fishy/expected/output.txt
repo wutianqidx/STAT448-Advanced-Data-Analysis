@@ -1,0 +1,747 @@
+                                       Linear Correlation Analyses for fishy Data                                      1
+                                                                                  09:45 Tuesday, December 15, 2026
+
+                                                   The CORR Procedure
+
+                                    4  Variables:  weight   length1  length3  height
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     weight          30   373.22333   257.34716       11197    93.10000   826.60000
+                     length1         30    24.42000     6.44694   732.60000    15.30000    35.20000
+                     length3         30    28.40667     8.17540   852.20000    17.10000    41.90000
+                     height          30     9.29233     3.86104   278.77000     4.58000    15.26000
+
+
+                                       Pearson Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                                           weight       length1       length3        height
+
+                            weight        1.00000       0.97504       0.98467       0.99034
+                                                         <.0001        <.0001        <.0001
+
+                            length1       0.97504       1.00000       0.99807       0.96828
+                                           <.0001                      <.0001        <.0001
+
+                            length3       0.98467       0.99807       1.00000       0.98190
+                                           <.0001        <.0001                      <.0001
+
+                            height        0.99034       0.96828       0.98190       1.00000
+                                           <.0001        <.0001        <.0001
+
+                                     Nonlinear Correlation Analyses for fishy Data                                     2
+                                                                                  09:45 Tuesday, December 15, 2026
+
+                                                   The CORR Procedure
+
+                                    4  Variables:  weight   length1  length3  height
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev      Median     Minimum     Maximum
+
+                     weight          30   373.22333   257.34716   288.80000    93.10000   826.60000
+                     length1         30    24.42000     6.44694    23.95000    15.30000    35.20000
+                     length3         30    28.40667     8.17540    27.35000    17.10000    41.90000
+                     height          30     9.29233     3.86104     8.55000     4.58000    15.26000
+
+
+                                       Spearman Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                                           weight       length1       length3        height
+
+                            weight        1.00000       0.98653       0.99466       0.99989
+                                                         <.0001        <.0001        <.0001
+
+                            length1       0.98653       1.00000       0.99532       0.98664
+                                           <.0001                      <.0001        <.0001
+
+                            length3       0.99466       0.99532       1.00000       0.99477
+                                           <.0001        <.0001                      <.0001
+
+                            height        0.99989       0.98664       0.99477       1.00000
+                                           <.0001        <.0001        <.0001
+
+                                  Linear Correlation Analyses by group for fishy Data                                  3
+                                                                                  09:45 Tuesday, December 15, 2026
+
+------------------------------- species=Bream --------------------------------
+                                                   The CORR Procedure
+
+                                       Pearson Correlation Coefficients, N = 15
+                                              Prob > |r| under H0: Rho=0
+
+                                           weight       length1       length3        height
+
+                            weight        1.00000       0.99822       0.99841       0.99827
+                                                         <.0001        <.0001        <.0001
+
+                            length1       0.99822       1.00000       0.99997       0.99998
+                                           <.0001                      <.0001        <.0001
+
+                            length3       0.99841       0.99997       1.00000       0.99999
+                                           <.0001        <.0001                      <.0001
+
+                            height        0.99827       0.99998       0.99999       1.00000
+                                           <.0001        <.0001        <.0001
+
+                                  Linear Correlation Analyses by group for fishy Data                                  4
+                                                                                  09:45 Tuesday, December 15, 2026
+
+------------------------------- species=Roach --------------------------------
+                                                   The CORR Procedure
+
+                                       Pearson Correlation Coefficients, N = 15
+                                              Prob > |r| under H0: Rho=0
+
+                                           weight       length1       length3        height
+
+                            weight        1.00000       0.99763       0.99755       0.99758
+                                                         <.0001        <.0001        <.0001
+
+                            length1       0.99763       1.00000       0.99994       0.99998
+                                           <.0001                      <.0001        <.0001
+
+                            length3       0.99755       0.99994       1.00000       0.99997
+                                           <.0001        <.0001                      <.0001
+
+                            height        0.99758       0.99998       0.99997       1.00000
+                                           <.0001        <.0001        <.0001
+
+                                 Nonlinear Correlation Analyses by group for fishy Data                                5
+                                                                                  09:45 Tuesday, December 15, 2026
+
+------------------------------- species=Bream --------------------------------
+                                                   The CORR Procedure
+
+                                       Spearman Correlation Coefficients, N = 15
+                                              Prob > |r| under H0: Rho=0
+
+                                           weight       length1       length3        height
+
+                            weight        1.00000       0.99911       0.99911       1.00000
+                                                         <.0001        <.0001        <.0001
+
+                            length1       0.99911       1.00000       0.99821       0.99911
+                                           <.0001                      <.0001        <.0001
+
+                            length3       0.99911       0.99821       1.00000       0.99911
+                                           <.0001        <.0001                      <.0001
+
+                            height        1.00000       0.99911       0.99911       1.00000
+                                           <.0001        <.0001        <.0001
+
+                                 Nonlinear Correlation Analyses by group for fishy Data                                6
+                                                                                  09:45 Tuesday, December 15, 2026
+
+------------------------------- species=Roach --------------------------------
+                                                   The CORR Procedure
+
+                                       Spearman Correlation Coefficients, N = 15
+                                              Prob > |r| under H0: Rho=0
+
+                                           weight       length1       length3        height
+
+                            weight        1.00000       0.99553       0.99732       0.99911
+                                                         <.0001        <.0001        <.0001
+
+                            length1       0.99553       1.00000       0.99640       0.99642
+                                           <.0001                      <.0001        <.0001
+
+                            length3       0.99732       0.99640       1.00000       0.99821
+                                           <.0001        <.0001                      <.0001
+
+                            height        0.99911       0.99642       0.99821       1.00000
+                                           <.0001        <.0001        <.0001
+
+                                         Vertical Box Plot of Weight by species                                        7
+                                                                                  09:45 Tuesday, December 15, 2026
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  length1
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean                    24.42    Sum Observations         732.6
+                            Std Deviation      6.44693993    Variance            41.5630345
+                            Skewness           0.28941411    Kurtosis            -1.1239598
+                            Uncorrected SS       19095.42    Corrected SS          1205.328
+                            Coeff Variation    26.4002454    Std Error Mean      1.17704481
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     24.42000     Std Deviation            6.44694
+                                 Median   23.95000     Variance                41.56303
+                                 Mode     15.30000     Range                   19.90000
+                                                       Interquartile Range     10.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  20.74687    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         35.20
+                                                 99%              35.20
+                                                 95%              35.00
+                                                 90%              34.15
+                                                 75% Q3           29.20
+                                                 50% Median       23.95
+                                                 25% Q1           19.20
+                                                 10%              16.25
+                                                 5%               15.30
+                                                 1%               15.30
+                                                 0% Min           15.30
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                           15.3       27         33.9       13
+                                           15.3       21         34.0        3
+                                           15.3       20         34.3        8
+                                           17.2       28         35.0       11
+                                           17.2       25         35.2        2
+
+
+
+                                         Vertical Box Plot of Weight by species                                        8
+                                                                                  09:45 Tuesday, December 15, 2026
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  weight
+
+                                                        Moments
+
+                            N                          30    Sum Weights                 30
+                            Mean               373.223333    Sum Observations       11196.7
+                            Std Deviation      257.347158    Variance            66227.5598
+                            Skewness           0.56239514    Kurtosis            -1.1961749
+                            Uncorrected SS     6099468.93    Corrected SS        1920599.23
+                            Coeff Variation    68.9525909    Std Error Mean      46.9849479
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     373.2233     Std Deviation          257.34716
+                                 Median   288.8000     Variance                   66228
+                                 Mode        .         Range                  733.50000
+                                                       Interquartile Range    422.30000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.943466    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         826.6
+                                                 99%              826.6
+                                                 95%              818.4
+                                                 90%              777.2
+                                                 75% Q3           570.1
+                                                 50% Median       288.8
+                                                 25% Q1           147.8
+                                                 10%              105.8
+                                                 5%                93.5
+                                                 1%                93.1
+                                                 0% Min            93.1
+
+
+                                                  Extreme Observations
+ 
+                                         -----Lowest----        ----Highest----
+ 
+                                          Value      Obs         Value      Obs
+
+                                           93.1       21         767.7       13
+                                           93.5       27         768.7        3
+                                           93.7       20         785.7        8
+                                          117.9       25         818.4       11
+                                          118.6       28         826.6        2
+
+
+                                         Vertical Box Plot of Weight by species                                        9
+                                                                                  09:45 Tuesday, December 15, 2026
+
+---------------------------------------------------- species=Bream -----------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  length3
+
+                                                        Moments
+
+                            N                          15    Sum Weights                 15
+                            Mean               35.0933333    Sum Observations         526.4
+                            Std Deviation      5.43736631    Variance            29.5649524
+                            Skewness           -0.2334062    Kurtosis            -1.4287041
+                            Uncorrected SS       18887.04    Corrected SS        413.909333
+                            Coeff Variation    15.4940149    Std Error Mean      1.40392194
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     35.09333     Std Deviation            5.43737
+                                 Median   34.80000     Variance                29.56495
+                                 Mode     40.40000     Range                   15.10000
+                                                       Interquartile Range     11.20000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  24.99664    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          41.9
+                                                 99%               41.9
+                                                 95%               41.9
+                                                 90%               41.7
+                                                 75% Q3            40.4
+                                                 50% Median        34.8
+                                                 25% Q1            29.2
+                                                 10%               27.3
+                                                 5%                26.8
+                                                 1%                26.8
+                                                 0% Min            26.8
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                           26.8       14         40.4        3
+                                           27.3       10         40.4       13
+                                           28.5        9         40.9        8
+                                           29.2        1         41.7       11
+                                           31.3        4         41.9        2
+
+
+
+                                         Vertical Box Plot of Weight by species                                       10
+                                                                                  09:45 Tuesday, December 15, 2026
+
+---------------------------------------------------- species=Bream -----------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  height
+
+                                                        Moments
+
+                            N                          15    Sum Weights                 15
+                            Mean               12.7766667    Sum Observations        191.65
+                            Std Deviation       1.9811781    Variance            3.92506667
+                            Skewness            -0.239482    Kurtosis            -1.4260463
+                            Uncorrected SS      2503.5991    Corrected SS        54.9509333
+                            Coeff Variation    15.5062205    Std Error Mean      0.51153799
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     12.77667     Std Deviation            1.98118
+                                 Median   12.67000     Variance                 3.92507
+                                 Mode       .          Range                    5.50000
+                                                       Interquartile Range      4.09000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  24.97697    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         15.26
+                                                 99%              15.26
+                                                 95%              15.26
+                                                 90%              15.18
+                                                 75% Q3           14.71
+                                                 50% Median       12.67
+                                                 25% Q1           10.62
+                                                 10%               9.93
+                                                 5%                9.76
+                                                 1%                9.76
+                                                 0% Min            9.76
+
+
+                                                  Extreme Observations
+ 
+                                         -----Lowest----        ----Highest----
+ 
+                                          Value      Obs         Value      Obs
+
+                                           9.76       14         14.70       13
+                                           9.93       10         14.71        3
+                                          10.36        9         14.88        8
+                                          10.62        1         15.18       11
+                                          11.41        4         15.26        2
+
+
+
+                                         Vertical Box Plot of Weight by species                                       11
+                                                                                  09:45 Tuesday, December 15, 2026
+
+---------------------------------------------------- species=Roach -----------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  length3
+
+                                                        Moments
+
+                            N                          15    Sum Weights                 15
+                            Mean                    21.72    Sum Observations         325.8
+                            Std Deviation      3.61568014    Variance            13.0731429
+                            Skewness           0.37528362    Kurtosis            -1.0081294
+                            Uncorrected SS         7259.4    Corrected SS           183.024
+                            Coeff Variation    16.6467778    Std Error Mean       0.9335646
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     21.72000     Std Deviation            3.61568
+                                 Median   21.60000     Variance                13.07314
+                                 Mode     17.20000     Range                   10.30000
+                                                       Interquartile Range      5.60000
+
+                         Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  23.26566    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          27.4
+                                                 99%               27.4
+                                                 95%               27.4
+                                                 90%               27.4
+                                                 75% Q3            24.9
+                                                 50% Median        21.6
+                                                 25% Q1            19.3
+                                                 10%               17.2
+                                                 5%                17.1
+                                                 1%                17.1
+                                                 0% Min            17.1
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                           17.1       21         22.9       22
+                                           17.2       27         24.9       16
+                                           17.2       20         26.9       19
+                                           19.3       28         27.4       18
+                                           19.3       25         27.4       23
+
+
+
+                                         Vertical Box Plot of Weight by species                                       12
+                                                                                  09:45 Tuesday, December 15, 2026
+
+---------------------------------------------------- species=Roach -----------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  height
+
+                                                        Moments
+
+                            N                          15    Sum Weights                 15
+                            Mean                    5.808    Sum Observations         87.12
+                            Std Deviation      0.96930903    Variance               0.93956
+                            Skewness           0.37586117    Kurtosis            -1.0053953
+                            Uncorrected SS       519.1468    Corrected SS          13.15384
+                            Coeff Variation    16.6892051    Std Error Mean      0.25027452
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     5.808000     Std Deviation            0.96931
+                                 Median   5.770000     Variance                 0.93956
+                                 Mode     4.590000     Range                    2.76000
+                                                       Interquartile Range      1.51000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  23.20652    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          7.34
+                                                 99%               7.34
+                                                 95%               7.34
+                                                 90%               7.32
+                                                 75% Q3            6.66
+                                                 50% Median        5.77
+                                                 25% Q1            5.15
+                                                 10%               4.59
+                                                 5%                4.58
+                                                 1%                4.58
+                                                 0% Min            4.58
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                           4.58       21         6.12       22
+                                           4.59       27         6.66       16
+                                           4.59       20         7.20       19
+                                           5.15       25         7.32       23
+                                           5.17       28         7.34       18
+
+
+                                         Vertical Box Plot of Weight by species                                       13
+                                                                                  09:45 Tuesday, December 15, 2026
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  length1
+
+                                       Basic Confidence Limits Assuming Normality
+ 
+                                 Parameter          Estimate     95% Confidence Limits
+
+                                 Mean               24.42000      22.01267    26.82733
+                                 Std Deviation       6.44694       5.13439     8.66672
+                                 Variance           41.56303      26.36194    75.11202
+
+
+                                               Tests for Location: Mu0=30
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -4.74069    Pr > |t|    <.0001
+                                    Sign           M        -9    Pr >= |M|   0.0014
+                                    Signed Rank    S    -182.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.930796    Pr < W       0.0516
+                              Kolmogorov-Smirnov    D     0.128383    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.081736    Pr > W-Sq    0.1965
+                              Anderson-Darling      A-Sq  0.588866    Pr > A-Sq    0.1185
+
+
+                                         Vertical Box Plot of Weight by species                                       14
+                                                                                  09:45 Tuesday, December 15, 2026
+
+                                                  The TTEST Procedure
+
+                                   Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                               --------  --------  --------  --------  --------  --------
+                                24.4200   22.0127   26.8273    6.4469    5.1344    8.6667
+
+                                                    DF   t Value  Pr > |t|
+                                              --------  --------  --------
+                                                    29     -4.74    <.0001
+
+
+                                         Vertical Box Plot of Weight by species                                       15
+                                                                                  09:45 Tuesday, December 15, 2026
+
+---------------------------------------------------- species=Bream -----------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  length3
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  24.99664    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.904475    Pr < W       0.1114
+                              Kolmogorov-Smirnov    D     0.168792    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.070989    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.498077    Pr > A-Sq    0.1863
+
+
+
+                                         Vertical Box Plot of Weight by species                                       16
+                                                                                  09:45 Tuesday, December 15, 2026
+
+---------------------------------------------------- species=Roach -----------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  length3
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  23.26566    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.912734    Pr < W       0.1491
+                              Kolmogorov-Smirnov    D     0.139450    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.053856    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.422411    Pr > A-Sq   >0.2500
+
+
+                                         Vertical Box Plot of Weight by species                                       17
+                                                                                  09:45 Tuesday, December 15, 2026
+
+                                                  The TTEST Procedure
+
+                 species     Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 Bream                       35.0933   32.0822   38.1044    5.4374    3.9808    8.5753
+                 Roach                       21.7200   19.7177   23.7223    3.6157    2.6471    5.7023
+                 Diff (1-2)  Pooled          13.3733    9.9198   16.8269    4.6173    3.6642    6.2446
+                 Diff (1-2)  Satterthwaite   13.3733    9.8963   16.8503                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            28      7.93    <.0001
+                                 Satterthwaite  Unequal      24.356      7.93    <.0001
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        14        14      2.26    0.1389
+
+
+                                         Vertical Box Plot of Weight by species                                       18
+                                                                                  09:45 Tuesday, December 15, 2026
+
+---------------------------------------------------- species=Bream -----------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  lnweight
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  76.82076    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.897882    Pr < W       0.0883
+                              Kolmogorov-Smirnov    D     0.162860    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.080069    Pr > W-Sq    0.1986
+                              Anderson-Darling      A-Sq  0.542645    Pr > A-Sq    0.1399
+
+
+
+                                         Vertical Box Plot of Weight by species                                       19
+                                                                                  09:45 Tuesday, December 15, 2026
+
+---------------------------------------------------- species=Roach -----------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  lnweight
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  58.26761    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.922017    Pr < W       0.2068
+                              Kolmogorov-Smirnov    D     0.127951    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.041995    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.359065    Pr > A-Sq   >0.2500
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_hw3_brooklyn",
+  "source_file": "homework/HW3/HW3_twu38.sas",
+  "source_blob_sha": "a8c87c3f9d318a6a3b7d970da7ae30c61078e16a",
+  "source_commit": "b8b3869547ecd228363aa104f9b413e4a9e5be5d",
+  "notes": "HW3 Brooklyn home sales, parts 1-5 (tabulate, glm, anova/tukey, lsmeans, simple reg); the two CSVs replaced by 40 and 70 inline mock rows; later regression parts are in t004_hw3_brooklyn_reg"
+}

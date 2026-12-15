@@ -1,0 +1,1061 @@
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.BIRTH2007         Observations          100
+                         Member Type          DATA                   Variables             20
+                         Engine               PARQUET                Indexes               0
+                         Created              12/15/2026 09:47:19    Observation Length    160
+                         Last Modified        12/15/2026 09:47:19    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  16384
+Max Obs per Page    102
+Filename            /tmp/work/r_aa06ee8cc27e465dade2cab78bbb29dd/work/671b0119-4632-4994-9deb-ddb7d2dd2f07/birth2007.par
+                    quet
+Release Created     1.5.141
+Host Created        LINUX
+Inode Number        3704754
+Access Permission   rw-r--r--
+File Size (bytes)   14402
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                             #    Variable       Type    Len
+
+                                            12    APGAR5         Num       8
+                                            13    APGAR5R        Num       8
+                                            20    ATTENDC        Num       8
+                                            17    BFACIL         Num       8
+                                            15    BWTRC          Num       8
+                                             5    CIG_1          Num       8
+                                             6    CIG_2          Num       8
+                                             7    CIG_3          Num       8
+                                             4    CIG_REC        Char      8
+                                             1    DBWT           Num       8
+                                            14    DPLURAL        Num       8
+                                             3    MAGER          Num       8
+                                            16    MAGERC         Num       8
+                                            19    MARR           Num       8
+                                            10    MEDUC          Num       8
+                                            18    MRACE          Num       8
+                                             9    PRECARE_REC    Num       8
+                                            11    RDMETH_REC     Num       8
+                                             2    SEX            Char      8
+                                             8    WTGAIN         Num       8
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     2
+
+                                                   The FREQ Procedure
+
+                                               Table of BWTRC by APGAR5R
+
+                                      BWTRC     APGAR5R
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |       2|       3|       4|  Total
+                                      ---------+--------+--------+--------+
+                                             2 |      5 |      8 |     11 |     24
+                                               |   5.00 |   8.00 |  11.00 |  24.00
+                                               |  20.83 |  33.33 |  45.83 |
+                                               |  14.29 |  28.57 |  29.73 |
+                                      ---------+--------+--------+--------+
+                                             3 |     30 |     20 |     26 |     76
+                                               |  30.00 |  20.00 |  26.00 |  76.00
+                                               |  39.47 |  26.32 |  34.21 |
+                                               |  85.71 |  71.43 |  70.27 |
+                                      ---------+--------+--------+--------+
+                                      Total          35       28       37      100
+                                                  35.00    28.00    37.00   100.00
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                Table of BWTRC by MAGERC
+
+                                      BWTRC     MAGERC
+
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |       5|       6|       7|  Total
+                                      ---------+--------+--------+--------+
+                                             2 |      8 |      8 |      8 |     24
+                                               |   8.00 |   8.00 |   8.00 |  24.00
+                                               |  33.33 |  33.33 |  33.33 |
+                                               |  26.67 |  24.24 |  21.62 |
+                                      ---------+--------+--------+--------+
+                                             3 |     22 |     25 |     29 |     76
+                                               |  22.00 |  25.00 |  29.00 |  76.00
+                                               |  28.95 |  32.89 |  38.16 |
+                                               |  73.33 |  75.76 |  78.38 |
+                                      ---------+--------+--------+--------+
+                                      Total          30       33       37      100
+                                                  30.00    33.00    37.00   100.00
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     4
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.BIRTH2007_1
+                                      Response Variable          DBWTB           
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                    Response Profile            
+                                            Probability modeled is DBWTB='1'    
+
+                                        Ordered Value  DBWTB     Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  0                      76
+                                                    2  1                      24
+
+                                                Class Level Information         
+
+                                                               Design Variables
+                                       Class        Value                       
+                                       -----------  --------  --------  --------
+                                       MRACE        0                1          
+                                                    1                0          
+                                       MARR         0                1          
+                                                    1                0          
+                                       RDMETH_REC   3                1          
+                                                    4                0          
+                                       MAGERC       5                1         0
+                                                    6                0         1
+                                                    7                0         0
+                                       PRECARE_REC  3                1          
+                                                    4                0          
+                                       MEDUC        6                1         0
+                                                    7                0         1
+                                                    8                0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               112.216                   115.883
+                                  SC                114.821                   141.934
+                                  -2 Log L          110.216                    95.883
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     14.3332         9      0.1110
+                                   Score                14.8063         9      0.0964
+                                   Wald                 12.6593         9      0.1786
+
+                                               Type 3 Analysis of Effects            
+
+                                   Effect             DF  Wald Chi-Square  Pr > ChiSq
+                                   -----------  --------  ---------------  ----------
+                                   MRACE               1           0.0188      0.8908
+                                   MARR                1           0.2066      0.6494
+                                   WTGAIN              1           1.7104      0.1909
+                                   RDMETH_REC          1           0.3094      0.5781
+                                   MAGERC              2           0.4365      0.8039
+                                   PRECARE_REC         1           0.0351      0.8514
+                                   MEDUC               2          10.8467      0.0044
+
+                                        Analysis of Maximum Likelihood Estimates                       
+
+                 Parameter                    DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                 -----------  --------  --------  --------  --------------  ---------------  ----------
+                 Intercept                     1   -2.2333          1.0254           4.7433      0.0294
+                 MRACE        0                1    0.0736          0.5363           0.0188      0.8908
+                 MARR         0                1   -0.2475          0.5444           0.2066      0.6494
+                 WTGAIN                        1    0.0219          0.0168           1.7104      0.1909
+                 RDMETH_REC   3                1   -0.2912          0.5236           0.3094      0.5781
+                 MAGERC       5                1    0.3376          0.6222           0.2944      0.5874
+                 MAGERC       6                1    0.3851          0.6481           0.3531      0.5524
+                 PRECARE_REC  3                1   -0.0972          0.5188           0.0351      0.8514
+                 MEDUC        6                1    1.5863          0.6273           6.3955      0.0114
+                 MEDUC        7                1   -0.3370          0.6878           0.2400      0.6242
+
+                                                  Odds Ratio Estimates                     
+
+                                                                 95% Wald Confidence Limits
+                             Effect              Point Estimate                            
+                             ------------------  --------------  ------------  ------------
+                             MRACE 0 vs 1                 1.076         0.376         3.079
+                             MARR 0 vs 1                  0.781         0.269         2.270
+                             WTGAIN                       1.022         0.989         1.056
+                             RDMETH_REC 3 vs 4            0.747         0.268         2.085
+                             MAGERC 5 vs 7                1.402         0.414         4.745
+                             MAGERC 6 vs 7                1.470         0.413         5.235
+                             PRECARE_REC 3 vs 4           0.907         0.328         2.508
+                             MEDUC 6 vs 8                 4.886         1.429        16.706
+                             MEDUC 7 vs 8                 0.714         0.185         2.749
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      73.1  Somers' D     0.463
+                             Percent Discordant      26.9  Gamma         0.463
+                             Percent Tied             0.0  Tau-a         0.171
+                             Pairs                   1824  c             0.731
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     5
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.BIRTH2007_1
+                                      Response Variable          DBWTB           
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                    Response Profile            
+                                            Probability modeled is DBWTB='1'    
+
+                                        Ordered Value  DBWTB     Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  0                      76
+                                                    2  1                      24
+
+                                                Class Level Information         
+
+                                                               Design Variables
+                                       Class        Value                       
+                                       -----------  --------  --------  --------
+                                       MRACE        0                1          
+                                                    1                0          
+                                       MARR         0                1          
+                                                    1                0          
+                                       RDMETH_REC   3                1          
+                                                    4                0          
+                                       MAGERC       5                1         0
+                                                    6                0         1
+                                                    7                0         0
+                                       PRECARE_REC  3                1          
+                                                    4                0          
+                                       MEDUC        6                1         0
+                                                    7                0         1
+                                                    8                0         0
+
+                                               Step 0. Intercept entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                   -2 Log L = 110.216
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               14.8063         9      0.0964
+
+                                             Step 1. Effect MEDUC entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               112.216                   105.204
+                                  SC                114.821                   113.020
+                                  -2 Log L          110.216                    99.204
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     11.0117         2      0.0041
+                                   Score                11.8787         2      0.0026
+                                   Wald                 10.7614         2      0.0046
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                                3.2678         7      0.8592
+
+                NOTE: No (additional) effects met the 0.05 significance level for entry into the model.
+
+                                             Summary of Stepwise Selection                                  
+
+                            Effect
+                Step  Entered   Removed         DF  Number In  Score Chi-Square  Wald Chi-Square  Pr > ChiSq
+            --------  --------  --------  --------  ---------  ----------------  ---------------  ----------
+                   1  MEDUC                      2          1           11.8787                       0.0026
+
+                                                   Variables Selected
+
+                                                   Variable
+                                                   --------
+                                                   MEDUC   
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    MEDUC            2          10.7614      0.0046
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept                   1   -1.6422          0.4460          13.5574      0.0002
+                  MEDUC      6                1    1.5681          0.5893           7.0808      0.0078
+                  MEDUC      7                1   -0.1823          0.6566           0.0771      0.7813
+
+                                                  Odds Ratio Estimates                  
+
+                                                              95% Wald Confidence Limits
+                                Effect        Point Estimate                            
+                                ------------  --------------  ------------  ------------
+                                MEDUC 6 vs 8           4.798         1.512        15.228
+                                MEDUC 7 vs 8           0.833         0.230         3.018
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      54.4  Somers' D     0.374
+                             Percent Discordant      16.9  Gamma         0.525
+                             Percent Tied            28.7  Tau-a         0.138
+                             Pairs                   1824  c             0.687
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     6
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.BIRTH2007_1
+                                      Response Variable          DBWTB           
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                    Response Profile            
+                                            Probability modeled is DBWTB='1'    
+
+                                        Ordered Value  DBWTB     Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  0                      76
+                                                    2  1                      24
+
+                                                Class Level Information         
+
+                                                               Design Variables
+                                       Class        Value                       
+                                       -----------  --------  --------  --------
+                                       MRACE        0                1          
+                                                    1                0          
+                                       MARR         0                1          
+                                                    1                0          
+                                       RDMETH_REC   3                1          
+                                                    4                0          
+                                       MAGERC       5                1         0
+                                                    6                0         1
+                                                    7                0         0
+                                       PRECARE_REC  3                1          
+                                                    4                0          
+                                       MEDUC        6                1         0
+                                                    7                0         1
+                                                    8                0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               112.216                   115.883
+                                  SC                114.821                   141.934
+                                  -2 Log L          110.216                    95.883
+
+                                  R-Square    0.1335  Max-rescaled R-Square    0.1999
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     14.3332         9      0.1110
+                                   Score                14.8063         9      0.0964
+                                   Wald                 12.6593         9      0.1786
+
+                                               Type 3 Analysis of Effects            
+
+                                   Effect             DF  Wald Chi-Square  Pr > ChiSq
+                                   -----------  --------  ---------------  ----------
+                                   MRACE               1           0.0188      0.8908
+                                   MARR                1           0.2066      0.6494
+                                   WTGAIN              1           1.7104      0.1909
+                                   RDMETH_REC          1           0.3094      0.5781
+                                   MAGERC              2           0.4365      0.8039
+                                   PRECARE_REC         1           0.0351      0.8514
+                                   MEDUC               2          10.8467      0.0044
+
+                                        Analysis of Maximum Likelihood Estimates                       
+
+                 Parameter                    DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                 -----------  --------  --------  --------  --------------  ---------------  ----------
+                 Intercept                     1   -2.2333          1.0254           4.7433      0.0294
+                 MRACE        0                1    0.0736          0.5363           0.0188      0.8908
+                 MARR         0                1   -0.2475          0.5444           0.2066      0.6494
+                 WTGAIN                        1    0.0219          0.0168           1.7104      0.1909
+                 RDMETH_REC   3                1   -0.2912          0.5236           0.3094      0.5781
+                 MAGERC       5                1    0.3376          0.6222           0.2944      0.5874
+                 MAGERC       6                1    0.3851          0.6481           0.3531      0.5524
+                 PRECARE_REC  3                1   -0.0972          0.5188           0.0351      0.8514
+                 MEDUC        6                1    1.5863          0.6273           6.3955      0.0114
+                 MEDUC        7                1   -0.3370          0.6878           0.2400      0.6242
+
+                                                  Odds Ratio Estimates                     
+
+                                                                 95% Wald Confidence Limits
+                             Effect              Point Estimate                            
+                             ------------------  --------------  ------------  ------------
+                             MRACE 0 vs 1                 1.076         0.376         3.079
+                             MARR 0 vs 1                  0.781         0.269         2.270
+                             WTGAIN                       1.022         0.989         1.056
+                             RDMETH_REC 3 vs 4            0.747         0.268         2.085
+                             MAGERC 5 vs 7                1.402         0.414         4.745
+                             MAGERC 6 vs 7                1.470         0.413         5.235
+                             PRECARE_REC 3 vs 4           0.907         0.328         2.508
+                             MEDUC 6 vs 8                 4.886         1.429        16.706
+                             MEDUC 7 vs 8                 0.714         0.185         2.749
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      73.1  Somers' D     0.463
+                             Percent Discordant      26.9  Gamma         0.463
+                             Percent Tied             0.0  Tau-a         0.171
+                             Pairs                   1824  c             0.731
+
+                                       Partition for the Hosmer and Lemeshow Test        
+
+                                                       DBWTB = 1           DBWTB = 0
+                                  Group     Total  Observed  Expected  Observed  Expected
+                               --------  --------  --------  --------  --------  --------
+                                      1        10         1      0.73         9      9.27
+                                      2        10         1      1.00         9      9.00
+                                      3        10         1      1.17         9      8.83
+                                      4        10         2      1.40         8      8.60
+                                      5        10         2      1.62         8      8.38
+                                      6        10         2      1.82         8      8.18
+                                      7        10         2      2.32         8      7.68
+                                      8        10         0      3.30        10      6.70
+                                      9        10         7      4.70         3      5.30
+                                     10        10         6      5.95         4      4.05
+
+                                        Hosmer and Lemeshow Goodness-of-Fit Test
+
+                                        Chi-Square        DF  Pr > ChiSq
+                                        ----------  --------  ----------
+                                            7.6778         8      0.4656
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     7
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.BIRTH2007  
+                                      Response Variable          APGAR5R         
+                                      Number of Response Levels  3               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                    Response Profile            
+
+                                        Ordered Value  APGAR5R   Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  2                      35
+                                                    2  3                      28
+                                                    3  4                      37
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information         
+
+                                                               Design Variables
+                                       Class        Value                       
+                                       -----------  --------  --------  --------
+                                       MRACE        0                1          
+                                                    1                0          
+                                       MARR         0                1          
+                                                    1                0          
+                                       RDMETH_REC   3                1          
+                                                    4                0          
+                                       MAGERC       5                1         0
+                                                    6                0         1
+                                                    7                0         0
+                                       PRECARE_REC  3                1          
+                                                    4                0          
+                                       MEDUC        6                1         0
+                                                    7                0         1
+                                                    8                0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        4.2064         9      0.8973
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               222.348                   224.636
+                                  SC                227.559                   253.292
+                                  -2 Log L          218.348                   202.636
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     15.7127         9      0.0731
+                                   Score                14.4844         9      0.1061
+                                   Wald                 14.4487         9      0.1072
+
+                                               Type 3 Analysis of Effects            
+
+                                   Effect             DF  Wald Chi-Square  Pr > ChiSq
+                                   -----------  --------  ---------------  ----------
+                                   MRACE               1           0.0005      0.9816
+                                   MARR                1           0.1197      0.7294
+                                   WTGAIN              1           0.4416      0.5063
+                                   RDMETH_REC          1           0.0407      0.8401
+                                   MAGERC              2           4.9136      0.0857
+                                   PRECARE_REC         1           0.0748      0.7845
+                                   MEDUC               2           8.6354      0.0133
+
+                                        Analysis of Maximum Likelihood Estimates                       
+
+                 Parameter                    DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                 -----------  --------  --------  --------  --------------  ---------------  ----------
+                 Intercept    2                1   -0.3031          0.7305           0.1722      0.6782
+                 Intercept    3                1    1.0084          0.7380           1.8669      0.1718
+                 MRACE        0                1   0.00908          0.3943           0.0005      0.9816
+                 MARR         0                1   -0.1411          0.4080           0.1197      0.7294
+                 WTGAIN                        1  -0.00803          0.0121           0.4416      0.5063
+                 RDMETH_REC   3                1   -0.0798          0.3956           0.0407      0.8401
+                 MAGERC       5                1    0.5230          0.4707           1.2343      0.2666
+                 MAGERC       6                1    1.0389          0.4691           4.9043      0.0268
+                 PRECARE_REC  3                1    0.1060          0.3876           0.0748      0.7845
+                 MEDUC        6                1   -1.4918          0.5129           8.4586      0.0036
+                 MEDUC        7                1   -0.4377          0.4581           0.9128      0.3394
+
+                                                  Odds Ratio Estimates                     
+
+                                                                 95% Wald Confidence Limits
+                             Effect              Point Estimate                            
+                             ------------------  --------------  ------------  ------------
+                             MRACE 0 vs 1                 1.009         0.466         2.186
+                             MARR 0 vs 1                  0.868         0.390         1.932
+                             WTGAIN                       0.992         0.969         1.016
+                             RDMETH_REC 3 vs 4            0.923         0.425         2.005
+                             MAGERC 5 vs 7                1.687         0.671         4.244
+                             MAGERC 6 vs 7                2.826         1.127         7.088
+                             PRECARE_REC 3 vs 4           1.112         0.520         2.377
+                             MEDUC 6 vs 8                 0.225         0.082         0.615
+                             MEDUC 7 vs 8                 0.646         0.263         1.584
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      67.7  Somers' D     0.357
+                             Percent Discordant      32.0  Gamma         0.358
+                             Percent Tied             0.2  Tau-a         0.239
+                             Pairs                   3311  c             0.678
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     8
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.BIRTH2007  
+                                      Response Variable          APGAR5R         
+                                      Number of Response Levels  3               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                    Response Profile            
+
+                                        Ordered Value  APGAR5R   Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  2                      35
+                                                    2  3                      28
+                                                    3  4                      37
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information         
+
+                                                               Design Variables
+                                       Class        Value                       
+                                       -----------  --------  --------  --------
+                                       MRACE        0                1          
+                                                    1                0          
+                                       MARR         0                1          
+                                                    1                0          
+                                       RDMETH_REC   3                1          
+                                                    4                0          
+                                       MAGERC       5                1         0
+                                                    6                0         1
+                                                    7                0         0
+                                       PRECARE_REC  3                1          
+                                                    4                0          
+                                       MEDUC        6                1         0
+                                                    7                0         1
+                                                    8                0         0
+
+                                               Step 0. Intercept entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                   -2 Log L = 218.348
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                               14.4844         9      0.1061
+
+                                             Step 1. Effect MEDUC entered:
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        1.6053         2      0.4481
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               222.348                   216.442
+                                  SC                227.559                   226.863
+                                  -2 Log L          218.348                   208.442
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      9.9063         2      0.0071
+                                   Score                 9.8703         2      0.0072
+                                   Wald                  9.0412         2      0.0109
+
+                                                Residual Chi-Square Test    
+
+                                            Chi-Square        DF  Pr > ChiSq
+                                            ----------  --------  ----------
+                                                5.8435         7      0.5581
+
+                NOTE: No (additional) effects met the 0.05 significance level for entry into the model.
+
+                                             Summary of Stepwise Selection                                  
+
+                            Effect
+                Step  Entered   Removed         DF  Number In  Score Chi-Square  Wald Chi-Square  Pr > ChiSq
+            --------  --------  --------  --------  ---------  ----------------  ---------------  ----------
+                   1  MEDUC                      2          1            9.8703                       0.0072
+
+                                                   Variables Selected
+
+                                                   Variable
+                                                   --------
+                                                   MEDUC   
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    MEDUC            2           9.0412      0.0109
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept  2                1   -0.1249          0.3158           0.1565      0.6924
+                  Intercept  3                1    1.1246          0.3376          11.0991      0.0009
+                  MEDUC      6                1   -1.4664          0.4952           8.7683      0.0031
+                  MEDUC      7                1   -0.3751          0.4349           0.7441      0.3884
+
+                                                  Odds Ratio Estimates                  
+
+                                                              95% Wald Confidence Limits
+                                Effect        Point Estimate                            
+                                ------------  --------------  ------------  ------------
+                                MEDUC 6 vs 8           0.231         0.087         0.609
+                                MEDUC 7 vs 8           0.687         0.293         1.612
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      47.0  Somers' D     0.263
+                             Percent Discordant      20.7  Gamma         0.388
+                             Percent Tied            32.2  Tau-a         0.176
+                             Pairs                   3311  c             0.631
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026     9
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.BIRTH2007  
+                                      Response Variable          APGAR5R         
+                                      Number of Response Levels  3               
+                                      Model                      cumulative logit
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                    Response Profile            
+
+                                        Ordered Value  APGAR5R   Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  2                      35
+                                                    2  3                      28
+                                                    3  4                      37
+
+                           Probabilities modeled are cumulated over the lower Ordered Values.
+
+                                                Class Level Information         
+
+                                                               Design Variables
+                                       Class        Value                       
+                                       -----------  --------  --------  --------
+                                       MRACE        0                1          
+                                                    1                0          
+                                       RDMETH_REC   3                1          
+                                                    4                0          
+                                       MAGERC       5                1         0
+                                                    6                0         1
+                                                    7                0         0
+                                       PRECARE_REC  3                1          
+                                                    4                0          
+                                       MEDUC        6                1         0
+                                                    7                0         1
+                                                    8                0         0
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                    Score Test for the Proportional Odds Assumption
+
+                                    Chi-Square        DF  Pr > ChiSq
+                                    ----------  --------  ----------
+                                        4.0129         8      0.8560
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               222.348                   222.755
+                                  SC                227.559                   248.807
+                                  -2 Log L          218.348                   202.755
+
+                                  R-Square    0.1444  Max-rescaled R-Square    0.1627
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     15.5929         8      0.0486
+                                   Score                14.3601         8      0.0728
+                                   Wald                 14.3749         8      0.0725
+
+                                               Type 3 Analysis of Effects            
+
+                                   Effect             DF  Wald Chi-Square  Pr > ChiSq
+                                   -----------  --------  ---------------  ----------
+                                   MRACE               1           0.0000      0.9959
+                                   WTGAIN              1           0.3924      0.5310
+                                   RDMETH_REC          1           0.0422      0.8373
+                                   MAGERC              2           5.0697      0.0793
+                                   PRECARE_REC         1           0.0756      0.7833
+                                   MEDUC               2           8.4780      0.0144
+
+                                        Analysis of Maximum Likelihood Estimates                       
+
+                 Parameter                    DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                 -----------  --------  --------  --------  --------------  ---------------  ----------
+                 Intercept    2                1   -0.4225          0.6398           0.4361      0.5090
+                 Intercept    3                1    0.8877          0.6458           1.8895      0.1693
+                 MRACE        0                1  -0.00201          0.3935           0.0000      0.9959
+                 WTGAIN                        1  -0.00748          0.0119           0.3924      0.5310
+                 RDMETH_REC   3                1   -0.0812          0.3955           0.0422      0.8373
+                 MAGERC       5                1    0.5257          0.4707           1.2472      0.2641
+                 MAGERC       6                1    1.0546          0.4687           5.0631      0.0244
+                 PRECARE_REC  3                1    0.1065          0.3872           0.0756      0.7833
+                 MEDUC        6                1   -1.4664          0.5087           8.3103      0.0039
+                 MEDUC        7                1   -0.4071          0.4475           0.8276      0.3630
+
+                                                  Odds Ratio Estimates                     
+
+                                                                 95% Wald Confidence Limits
+                             Effect              Point Estimate                            
+                             ------------------  --------------  ------------  ------------
+                             MRACE 0 vs 1                 0.998         0.461         2.158
+                             WTGAIN                       0.993         0.970         1.016
+                             RDMETH_REC 3 vs 4            0.922         0.425         2.002
+                             MAGERC 5 vs 7                1.692         0.672         4.256
+                             MAGERC 6 vs 7                2.871         1.146         7.193
+                             PRECARE_REC 3 vs 4           1.112         0.521         2.376
+                             MEDUC 6 vs 8                 0.231         0.085         0.625
+                             MEDUC 7 vs 8                 0.666         0.277         1.600
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      67.5  Somers' D     0.353
+                             Percent Discordant      32.2  Gamma         0.354
+                             Percent Tied             0.2  Tau-a         0.236
+                             Pairs                   3311  c             0.677
+
+                                       Partition for the Hosmer and Lemeshow Test                  
+
+                                            APGAR5R = 2         APGAR5R = 3         APGAR5R = 4
+                        Group     Total  Observed  Expected  Observed  Expected  Observed  Expected
+                     --------  --------  --------  --------  --------  --------  --------  --------
+                            1        10         4      6.13         2      2.41         4      1.46
+                            2        10         5      5.44         3      2.71         2      1.85
+                            3        10         7      4.90         1      2.91         2      2.19
+                            4        10         5      4.35         3      3.05         2      2.60
+                            5        10         4      3.81         2      3.14         4      3.05
+                            6        10         5      3.36         5      3.16         0      3.48
+                            7        10         2      2.64         4      3.06         4      4.30
+                            8        10         2      2.29         3      2.95         5      4.76
+                            9        10         1      1.67         3      2.57         6      5.77
+                           10        10         0      1.06         2      1.99         8      6.95
+
+                                        Hosmer and Lemeshow Goodness-of-Fit Test
+
+                                        Chi-Square        DF  Pr > ChiSq
+                                        ----------  --------  ----------
+                                           15.8720        17      0.5329
+
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026    10
+
+
+                                                  The GENMOD Procedure
+                                                   Model Information          
+
+                                         Item                            Value
+                                         ------------------  -----------------
+                                         Data Set            WORK.CIGBIRTH2007
+                                         Distribution                  Poisson
+                                         Link Function                     Log
+                                         Dependent Variable       DAILYCIG_AVG
+
+                                         Number of Observations Read        45
+                                         Number of Observations Used        45
+
+                                                Class Level Information         
+
+                                                               Design Variables
+                                       Class        Value                       
+                                       -----------  --------  --------  --------
+                                       MRACE        0                1          
+                                                    1                0          
+                                       MARR         0                1          
+                                                    1                0          
+                                       MAGERC       5                1         0
+                                                    6                0         1
+                                                    7                0         0
+                                       PRECARE_REC  3                1          
+                                                    4                0          
+                                       MEDUC        6                1         0
+                                                    7                0         1
+                                                    8                0         0
+
+                                   Analysis Of Maximum Likelihood Parameter Estimates                                
+
+                                                              Wald 95% Confidence Limits
+   Parameter                    DF  Estimate  Standard Error         Lower         Upper  Wald Chi-Square  Pr > ChiSq
+   -----------  --------  --------  --------  --------------  ------------  ------------  ---------------  ----------
+   Intercept                     1    2.6170          0.1392        2.3443        2.8898           353.65      <.0001
+   MRACE        0                1   -0.1390          0.0811       -0.2980        0.0199             2.94      0.0864
+   MARR         0                1    0.1882          0.0820        0.0275        0.3489             5.27      0.0217
+   WTGAIN                        1    0.0002          0.0027       -0.0052        0.0056             0.01      0.9411
+   MAGERC       5                1   -0.1367          0.0997       -0.3321        0.0586             1.88      0.1701
+   MAGERC       6                1   -0.0497          0.1008       -0.2473        0.1479             0.24      0.6220
+   PRECARE_REC  3                1    0.0596          0.0792       -0.0956        0.2147             0.57      0.4519
+   MEDUC        6                1   -0.0812          0.1152       -0.3069        0.1446             0.50      0.4810
+   MEDUC        7                1    0.1416          0.0959       -0.0463        0.3295             2.18      0.1398
+   Scale                         0    1.0000          0.0000        1.0000        1.0000                             
+
+                                       Note: The scale parameter was held fixed.
+
+                                        Criteria For Assessing Goodness Of Fit         
+
+                                Criterion                       DF      Value  Value/DF
+                                ------------------------  --------  ---------  --------
+                                Deviance                        36    74.4674    2.0685
+                                Scaled Deviance                 36    74.4674    2.0685
+                                Pearson Chi-Square              36    71.9776    1.9994
+                                Scaled Pearson X2               36    71.9776    1.9994
+                                Log Likelihood                      1116.8756          
+                                Full Log Likelihood                 -137.6611          
+                                AIC (smaller is better)              293.3221          
+                                AICC (smaller is better)             298.4650          
+                                BIC (smaller is better)              309.5821          
+
+                                           LR Statistics For Type 1 Analysis           
+
+                                Source       Deviance        DF  Chi-Square  Pr > ChiSq
+                                -----------  --------  --------  ----------  ----------
+                                Intercept     88.6262                                  
+                                MRACE         84.8966         1        3.73      0.0535
+                                MARR          80.9900         1        3.91      0.0481
+                                WTGAIN        80.8183         1        0.17      0.6785
+                                MAGERC        79.9902         2        0.83      0.6610
+                                PRECARE_REC   79.3675         1        0.62      0.4300
+                                MEDUC         74.4674         2        4.90      0.0863
+
+                                           LR Statistics For Type 3 Analysis      
+
+                                     Source             DF  Chi-Square  Pr > ChiSq
+                                     -----------  --------  ----------  ----------
+                                     MRACE               1        2.92      0.0873
+                                     MARR                1        5.34      0.0209
+                                     WTGAIN              1        0.01      0.9411
+                                     MAGERC              2        1.91      0.3852
+                                     PRECARE_REC         1        0.57      0.4518
+                                     MEDUC               2        4.90      0.0863
+
+                                                   The Jenner System              09:47 Tuesday, December 15, 2026    11
+
+
+                                                  The GENMOD Procedure
+                                                   Model Information          
+
+                                         Item                            Value
+                                         ------------------  -----------------
+                                         Data Set            WORK.CIGBIRTH2007
+                                         Distribution                  Poisson
+                                         Link Function                     Log
+                                         Dependent Variable       DAILYCIG_AVG
+
+                                         Number of Observations Read        45
+                                         Number of Observations Used        45
+
+                                                Class Level Information         
+
+                                                               Design Variables
+                                       Class        Value                       
+                                       -----------  --------  --------  --------
+                                       MRACE        0                1          
+                                                    1                0          
+                                       MARR         0                1          
+                                                    1                0          
+                                       MAGERC       5                1         0
+                                                    6                0         1
+                                                    7                0         0
+                                       PRECARE_REC  3                1          
+                                                    4                0          
+                                       MEDUC        6                1         0
+                                                    7                0         1
+                                                    8                0         0
+
+                                   Analysis Of Maximum Likelihood Parameter Estimates                                
+
+                                                              Wald 95% Confidence Limits
+   Parameter                    DF  Estimate  Standard Error         Lower         Upper  Wald Chi-Square  Pr > ChiSq
+   -----------  --------  --------  --------  --------------  ------------  ------------  ---------------  ----------
+   Intercept                     1    2.6170          0.2001        2.2247        3.0093           170.97      <.0001
+   MRACE        0                1   -0.1390          0.1166       -0.3677        0.0896             1.42      0.2332
+   MARR         0                1    0.1882          0.1179       -0.0429        0.4193             2.55      0.1105
+   WTGAIN                        1    0.0002          0.0039       -0.0075        0.0079             0.00      0.9590
+   MAGERC       5                1   -0.1367          0.1433       -0.4177        0.1442             0.91      0.3401
+   MAGERC       6                1   -0.0497          0.1450       -0.3339        0.2345             0.12      0.7317
+   PRECARE_REC  3                1    0.0596          0.1138       -0.1636        0.2827             0.27      0.6009
+   MEDUC        6                1   -0.0812          0.1657       -0.4059        0.2435             0.24      0.6242
+   MEDUC        7                1    0.1416          0.1379       -0.1287        0.4118             1.05      0.3046
+   Scale                         0    1.4382          0.0000        1.4382        1.4382                             
+
+                      Note: The scale parameter was estimated by the square root of DEVIANCE/DOF.
+
+                                        Criteria For Assessing Goodness Of Fit         
+
+                                Criterion                       DF      Value  Value/DF
+                                ------------------------  --------  ---------  --------
+                                Deviance                        36    74.4674    2.0685
+                                Scaled Deviance                 36    36.0000    1.0000
+                                Pearson Chi-Square              36    71.9776    1.9994
+                                Scaled Pearson X2               36    34.7963    0.9666
+                                Log Likelihood                       539.9347          
+                                Full Log Likelihood                 -137.6611          
+                                AIC (smaller is better)              293.3221          
+                                AICC (smaller is better)             298.4650          
+                                BIC (smaller is better)              309.5821          
+
+                                           LR Statistics For Type 1 Analysis                          
+
+                 Source       Deviance    Num DF    Den DF   F Value    Pr > F  Chi-Square  Pr > ChiSq
+                 -----------  --------  --------  --------  --------  --------  ----------  ----------
+                 Intercept     88.6262                                                                
+                 MRACE         84.8966         1        36      1.80    0.1878        1.80      0.1793
+                 MARR          80.9900         1        36      1.89    0.1779        1.89      0.1694
+                 WTGAIN        80.8183         1        36      0.08    0.7749        0.08      0.7732
+                 MAGERC        79.9902         2        36      0.20    0.8195        0.40      0.8186
+                 PRECARE_REC   79.3675         1        36      0.30    0.5866        0.30      0.5832
+                 MEDUC         74.4674         2        36      1.18    0.3176        2.37      0.3059
+
+                                           LR Statistics For Type 3 Analysis                     
+
+                      Source         Num DF    Den DF   F Value    Pr > F  Chi-Square  Pr > ChiSq
+                      -----------  --------  --------  --------  --------  ----------  ----------
+                      MRACE               1        36      1.41    0.2423        1.41      0.2345
+                      MARR                1        36      2.58    0.1170        2.58      0.1082
+                      WTGAIN              1        36      0.00    0.9593        0.00      0.9590
+                      MAGERC              2        36      0.46    0.6342        0.92      0.6306
+                      PRECARE_REC         1        36      0.27    0.6041        0.27      0.6008
+                      MEDUC               2        36      1.18    0.3176        2.37      0.3059

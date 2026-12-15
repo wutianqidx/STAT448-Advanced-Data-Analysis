@@ -1,0 +1,470 @@
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.BKHOMESSMALL      Observations          40
+                         Member Type          DATA                   Variables             16
+                         Engine               PARQUET                Indexes               0
+                         Created              12/15/2026 09:46:36    Observation Length    240
+                         Last Modified        12/15/2026 09:46:36    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  24576
+Max Obs per Page    102
+Filename            /tmp/work/r_5a9875bb586b4ab79c1cfc0dcbf7b04e/work/ed9fee88-5128-40dd-b9cb-b1b0f3aab8ed/bkhomessmall.
+                    parquet
+Release Created     1.5.141
+Host Created        LINUX
+Inode Number        11894119
+Access Permission   rw-r--r--
+File Size (bytes)   12916
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                  #    Variable               Type    Len    Format
+
+                                  3    ADDRESS                Char     45
+                                  2    BUILDING_CLASS         Char     45
+                                 11    BUILDING_CLASS_CODE    Char      8
+                                  6    COM_UNITS              Num       8
+                                  9    GROSS_SQ_FT            Num       8    COMMA5.
+                                  8    LAND_SQ_FT             Num       8    COMMA5.
+                                 15    MED_INCOME             Num       8    DOLLAR10.
+                                  1    NEIGHBORHOOD           Char     45
+                                 16    REQ_LEASE_INCOME       Num       8    DOLLAR10.
+                                  5    RES_UNITS              Num       8
+                                 14    SAFE_RANK              Num       8
+                                 13    SALE_DATE              Num       8    MMDDYY10.
+                                 12    SALE_PRICE             Num       8    DOLLAR10.
+                                  7    TOT_UNITS              Num       8
+                                 10    YEAR_BUILT             Num       8
+                                  4    ZIP_CODE               Num       8
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.BKHOMES           Observations          70
+                         Member Type          DATA                   Variables             16
+                         Engine               PARQUET                Indexes               0
+                         Created              12/15/2026 09:46:36    Observation Length    240
+                         Last Modified        12/15/2026 09:46:36    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  24576
+Max Obs per Page    102
+Filename            /tmp/work/r_5a9875bb586b4ab79c1cfc0dcbf7b04e/work/ed9fee88-5128-40dd-b9cb-b1b0f3aab8ed/bkhomes.parqu
+                    et
+Release Created     1.5.141
+Host Created        LINUX
+Inode Number        11894125
+Access Permission   rw-r--r--
+File Size (bytes)   13583
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                  #    Variable               Type    Len    Format
+
+                                  3    ADDRESS                Char     45
+                                  2    BUILDING_CLASS         Char     45
+                                 11    BUILDING_CLASS_CODE    Char      8
+                                  6    COM_UNITS              Num       8
+                                  9    GROSS_SQ_FT            Num       8    COMMA5.
+                                  8    LAND_SQ_FT             Num       8    COMMA5.
+                                 15    MED_INCOME             Num       8    DOLLAR10.
+                                  1    NEIGHBORHOOD           Char     45
+                                 16    REQ_LEASE_INCOME       Num       8    DOLLAR10.
+                                  5    RES_UNITS              Num       8
+                                 14    SAFE_RANK              Num       8
+                                 13    SALE_DATE              Num       8    MMDDYY10.
+                                 12    SALE_PRICE             Num       8    DOLLAR10.
+                                  7    TOT_UNITS              Num       8
+                                 10    YEAR_BUILT             Num       8
+                                  4    ZIP_CODE               Num       8
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     3
+
+                         ---------------------------------------------------------------------
+                         |                            |              SALE_PRICE              |
+                         |                            |--------------------------------------|
+                         |                            |    Mean    |    Std     |     N      |
+                         |----------------------------+------------+------------+------------|
+                         |NEIGHBORHOOD |BUILDING_CLASS|            |            |            |
+                         |-------------+--------------|            |            |            |
+                         |BAY RIDGE    |01 ONE FAMILY |            |            |            |
+                         |             |HOMES         |   684871.80|   131859.73|        5.00|
+                         |             |--------------+------------+------------+------------|
+                         |             |02 TWO FAMILY |            |            |            |
+                         |             |HOMES         |   792774.67|    43388.44|        3.00|
+                         |             |--------------+------------+------------+------------|
+                         |             |03 THREE      |            |            |            |
+                         |             |FAMILY HOMES  |   847727.00|    91300.21|        2.00|
+                         |-------------+--------------+------------+------------+------------|
+                         |BEDFORD      |01 ONE FAMILY |            |            |            |
+                         |STUYVESANT   |HOMES         |   780145.00|   241913.24|        3.00|
+                         |             |--------------+------------+------------+------------|
+                         |             |02 TWO FAMILY |            |            |            |
+                         |             |HOMES         |   631140.67|   217220.34|        3.00|
+                         |             |--------------+------------+------------+------------|
+                         |             |03 THREE      |            |            |            |
+                         |             |FAMILY HOMES  |   575076.25|    74111.93|        4.00|
+                         |-------------+--------------+------------+------------+------------|
+                         |FLATBUSH     |01 ONE FAMILY |            |            |            |
+                         |             |HOMES         |   681890.50|    91237.28|        2.00|
+                         |             |--------------+------------+------------+------------|
+                         |             |02 TWO FAMILY |            |            |            |
+                         |             |HOMES         |   768923.00|           .|        1.00|
+                         |             |--------------+------------+------------+------------|
+                         |             |03 THREE      |            |            |            |
+                         |             |FAMILY HOMES  |   678968.00|   168936.44|        5.00|
+                         |-------------+--------------+------------+------------+------------|
+                         |PARK SLOPE   |01 ONE FAMILY |            |            |            |
+                         |             |HOMES         |   650664.60|   173456.29|        5.00|
+                         |             |--------------+------------+------------+------------|
+                         |             |02 TWO FAMILY |            |            |            |
+                         |             |HOMES         |   767203.00|   125071.63|        2.00|
+                         |             |--------------+------------+------------+------------|
+                         |             |03 THREE      |            |            |            |
+                         |             |FAMILY HOMES  |   728284.60|   166770.80|        5.00|
+                         ---------------------------------------------------------------------
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     4
+
+                                                   The GLM Procedure
+                                                Class Level Information                                
+
+                Class             Levels  Values                                                       
+                --------------  --------  -------------------------------------------------------------
+                NEIGHBORHOOD           4  BAY RIDGE BEDFORD STUYVESANT FLATBUSH PARK SLOPE             
+                BUILDING_CLASS         3  01 ONE FAMILY HOMES 02 TWO FAMILY HOMES 03 THREE FAMILY HOMES
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     5
+
+                                                   The GLM Procedure
+                                             Dependent Variable: SALE_PRICE                     
+
+                                                         Sum of                                 
+                        Source                 DF       Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  ------------  -----------  --------  --------
+                        Model                   5   58953977876  11790795575      0.49    0.7820
+                        Error                  34  819657517812  24107574053                    
+                        Corrected Total        39  878611495688                                 
+
+                                     R-Square  Coeff Var  Root MSE  SALE_PRICE Mean
+                                     --------  ---------  --------  ---------------
+                                     0.067099   22.18960  155266.1         699724.9
+
+                         Source                DF    Type I SS  Mean Square   F Value    Pr > F
+                         --------------  --------  -----------  -----------  --------  --------
+                         NEIGHBORHOOD           3  47238577468  15746192489      0.65    0.5865
+                         BUILDING_CLASS         2  11715400408   5857700204      0.24    0.7856
+
+                         Source                DF  Type III SS  Mean Square   F Value    Pr > F
+                         --------------  --------  -----------  -----------  --------  --------
+                         NEIGHBORHOOD           3  47856233700  15952077900      0.66    0.5813
+                         BUILDING_CLASS         2  11715400408   5857700204      0.24    0.7856
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     6
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                                
+
+                Class             Levels  Values                                                       
+                --------------  --------  -------------------------------------------------------------
+                NEIGHBORHOOD           4  BAY RIDGE BEDFORD STUYVESANT FLATBUSH PARK SLOPE             
+                BUILDING_CLASS         3  01 ONE FAMILY HOMES 02 TWO FAMILY HOMES 03 THREE FAMILY HOMES
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                             Dependent Variable: SALE_PRICE
+
+                   Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                   --------------------------------------------------------------------------------
+                   NEIGHBORHOOD             3 47238577468.0083 15746192489.3361       0.65     0.5865
+                   BUILDING_CLASS           2 11715400408.1992 5857700204.0996       0.24     0.7856
+                   Error                   34 819657517812.1675 24107574053.2990
+                   Corrected Total         39 878611495688.3750
+
+                               R-Square: 0.0671  Root MSE: 155266.1394  Mean: 699724.8750
+
+
+                                  Tukey's Studentized Range (HSD) Test for SALE_PRICE
+
+                           Alpha                                          0.05
+                           Error Degrees of Freedom                       34
+                           Error Mean Square                              24107574053.299042
+                           Critical Value of Studentized Range            3.81951
+
+                            Comparisons significant at the 0.05 level are indicated by ***.
+
+                                                                 Difference
+                       NEIGHBORHOOD                                 Between     Simultaneous 95%
+                       Comparison                                     Means     Confidence Limits
+
+                     BAY RIDGE          - PARK SLOPE           47384.3667 -132167.6577  226936.3910
+                     BAY RIDGE          - FLATBUSH             58870.7000 -140041.2375  257782.6375
+                     BAY RIDGE          - BEDFORD STUYVESANT   96397.5000  -91138.4731  283933.4731
+                     PARK SLOPE         - BAY RIDGE           -47384.3667 -226936.3910  132167.6577
+                     PARK SLOPE         - FLATBUSH             11486.3333 -179916.7677  202889.4344
+                     PARK SLOPE         - BEDFORD STUYVESANT   49013.1333 -130538.8910  228565.1577
+                     FLATBUSH           - BAY RIDGE           -58870.7000 -257782.6375  140041.2375
+                     FLATBUSH           - PARK SLOPE          -11486.3333 -202889.4344  179916.7677
+                     FLATBUSH           - BEDFORD STUYVESANT   37526.8000 -161385.1375  236438.7375
+                     BEDFORD STUYVESANT - BAY RIDGE           -96397.5000 -283933.4731   91138.4731
+                     BEDFORD STUYVESANT - PARK SLOPE          -49013.1333 -228565.1577  130538.8910
+                     BEDFORD STUYVESANT - FLATBUSH            -37526.8000 -236438.7375  161385.1375
+
+
+                                  Tukey's Studentized Range (HSD) Test for SALE_PRICE
+
+                           Alpha                                          0.05
+                           Error Degrees of Freedom                       34
+                           Error Mean Square                              24107574053.299042
+                           Critical Value of Studentized Range            3.46544
+
+                            Comparisons significant at the 0.05 level are indicated by ***.
+
+                                                                    Difference
+                    BUILDING_CLASS                                     Between     Simultaneous 95%
+                    Comparison                                           Means     Confidence Limits
+
+                  02 TWO FAMILY HOMES   - 01 ONE FAMILY HOMES     38437.3556 -121982.7456  198857.4567
+                  02 TWO FAMILY HOMES   - 03 THREE FAMILY HOMES   41062.5139 -117466.5180  199591.5458
+                  01 ONE FAMILY HOMES   - 02 TWO FAMILY HOMES    -38437.3556 -198857.4567  121982.7456
+                  01 ONE FAMILY HOMES   - 03 THREE FAMILY HOMES    2625.1583 -134114.7471  139365.0638
+                  03 THREE FAMILY HOMES - 02 TWO FAMILY HOMES    -41062.5139 -199591.5458  117466.5180
+                  03 THREE FAMILY HOMES - 01 ONE FAMILY HOMES     -2625.1583 -139365.0638  134114.7471
+
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     7
+
+                                                   The GLM Procedure
+                                                Class Level Information    
+
+                                             Class        Levels  Values   
+                                             ---------  --------  ---------
+                                             RES_UNITS         3  1 2 3    
+                                             SAFE_RANK         5  1 2 3 4 5
+
+                                         Number of Observations Read        70
+                                         Number of Observations Used        70
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     8
+
+                                                   The GLM Procedure
+                                            Dependent Variable: SALE_PRICE                      
+
+                                                         Sum of                                 
+                       Source                 DF        Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  -------------  -----------  --------  --------
+                       Model                   6   256972418948  42828736491      2.93    0.0139
+                       Error                  63   921465776861  14626440903                    
+                       Corrected Total        69  1178438195808                                 
+
+                                     R-Square  Coeff Var  Root MSE  SALE_PRICE Mean
+                                     --------  ---------  --------  ---------------
+                                     0.218062   18.69135  120939.8         647036.4
+
+                           Source           DF     Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  ------------  -----------  --------  --------
+                           RES_UNITS         2   52290067216  26145033608      1.79    0.1758
+                           SAFE_RANK         4  204682351732  51170587933      3.50    0.0121
+
+                           Source           DF   Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  ------------  -----------  --------  --------
+                           RES_UNITS         2   74742793516  37371396758      2.56    0.0857
+                           SAFE_RANK         4  204682351732  51170587933      3.50    0.0121
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026     9
+
+                                                   The GLM Procedure
+                                         Least Squares Means       
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                               SALE_PRICE    LSMEAN
+                                   RES_UNITS       LSMEAN    Number
+                                   ---------  -----------  --------
+                                   1          659291.7389         1
+                                   2          627826.5637         2
+                                   3          719191.4347         3
+
+                                        Least Squares Means for effect RES_UNITS
+                                         Pr > |t| for H0: LSMean(i)=LSMean(j) 
+                                      
+                                            Dependent Variable: SALE_PRICE    
+
+                                        i/j              1         2         3
+                                        --------  --------  --------  --------
+                                        1                     0.6144    0.2927
+                                        2           0.6144              0.0691
+                                        3           0.2927    0.0691          
+
+                                        Least Squares Means for Effect RES_UNITS    
+
+                                                             95% Confidence Limits
+                                                SALE_PRICE                          
+                                    RES_UNITS       LSMEAN                          
+                                    ---------  -----------  -----------  -----------
+                                    1          659291.7389  612431.6469  706151.8308
+                                    2          627826.5637  580174.7336  675478.3937
+                                    3          719191.4347  653218.7815  785164.0879
+
+                                        Least Squares Means for Effect RES_UNITS                          
+
+                                                Simultaneous 95% Confidence Limits for LSMean(i)-LSMean(j)
+                                    Difference                                                            
+                                       Between                                                            
+                     i         j         Means                                                            
+              --------  --------  ------------  -----------------------------  ---------------------------
+                     1         2   31465.17519                    -48500.1310                  111430.4814
+                     1         3  -59899.69583                   -155051.5619                   35252.1703
+                     2         3  -91364.87102                   -188397.0170                    5667.2750
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026    10
+
+                                                   The GLM Procedure
+                                         Least Squares Means       
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                               SALE_PRICE    LSMEAN
+                                   SAFE_RANK       LSMEAN    Number
+                                   ---------  -----------  --------
+                                   1          583508.6686         1
+                                   2          653414.2032         2
+                                   3          660573.7283         3
+                                   4          728192.2877         4
+                                   5          718160.6742         5
+
+                                        Least Squares Means for effect SAFE_RANK         
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)           
+                                                          
+                                             Dependent Variable: SALE_PRICE              
+
+                               i/j              1         2         3         4         5
+                               --------  --------  --------  --------  --------  --------
+                               1                     0.5229    0.3387    0.0109    0.0742
+                               2           0.5229              0.9999    0.5409    0.7669
+                               3           0.3387    0.9999              0.5850    0.8144
+                               4           0.0109    0.5409    0.5850              0.9997
+                               5           0.0742    0.7669    0.8144    0.9997          
+
+                                        Least Squares Means for Effect SAFE_RANK    
+
+                                                             95% Confidence Limits
+                                                SALE_PRICE                          
+                                    SAFE_RANK       LSMEAN                          
+                                    ---------  -----------  -----------  -----------
+                                    1          583508.6686  529504.8370  637512.5003
+                                    2          653414.2032  581244.4162  725583.9901
+                                    3          660573.7283  599940.4579  721206.9987
+                                    4          728192.2877  659867.2781  796517.2973
+                                    5          718160.6742  631262.0389  805059.3094
+
+                                        Least Squares Means for Effect SAFE_RANK                          
+
+                                                Simultaneous 95% Confidence Limits for LSMean(i)-LSMean(j)
+                                    Difference                                                            
+                                       Between                                                            
+                     i         j         Means                                                            
+              --------  --------  ------------  -----------------------------  ---------------------------
+                     1         2   -69905.5345                   -195080.1529                   55269.0839
+                     1         3   -77065.0597                   -192191.3170                   38061.1977
+                     1         4  -144683.6191                   -265268.2140                  -24099.0242
+                     1         5  -134652.0055                   -277575.0442                    8271.0332
+                     2         3    -7159.5252                   -140248.8578                  125929.8075
+                     2         4   -74778.0846                   -211150.8696                   61594.7004
+                     2         5   -64746.4710                   -219840.1800                   90347.2380
+                     3         4   -67618.5594                   -196741.4539                   61504.3350
+                     3         5   -57586.9459                   -206860.4394                   91686.5476
+                     4         5    10031.6136                   -142914.2605                  162977.4876
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026    11
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SALE_PRICE                                             
+
+                                         Number of Observations Read        70
+                                         Number of Observations Used        70
+
+                                                 Analysis of Variance                          
+
+                                                     Sum of        Mean
+                        Source                 DF      Squares       Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1  1.014099E12  1.014099E12    419.61    <.0001
+                        Error                  68  1.643391E11   2416750769                    
+                        Corrected Total        69  1.178438E12                                 
+
+                               Root MSE         49160.45941    R-Square            0.8605
+                               Dependent Mean  647036.37143    Adj R-Sq            0.8585
+                               Coeff Var            7.59779
+
+                                                  Parameter Estimates                      
+
+                                                    Parameter  Standard                    
+                             Variable           DF   Estimate     Error   t Value  Pr > |t|
+                             -----------  --------  ---------  --------  --------  --------
+                             Intercept           1     279326     18888     14.79    <.0001
+                             GROSS_SQ_FT         1  188.81414   9.21744     20.48    <.0001
+
+
+                                                   The Jenner System              09:46 Tuesday, December 15, 2026    12
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: SALE_PRICE                                             
+
+                                         Number of Observations Read        70
+                                         Number of Observations Used        70
+
+                                                 Analysis of Variance                          
+
+                                                     Sum of        Mean
+                        Source                 DF      Squares       Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1   1.67023E11   1.67023E11     11.23    0.0013
+                        Error                  68  1.011415E12  14873752971                    
+                        Corrected Total        69  1.178438E12                                 
+
+                               Root MSE        121957.99675    R-Square            0.1417
+                               Dependent Mean  647036.37143    Adj R-Sq            0.1291
+                               Coeff Var           18.84871
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1     553052     31608     17.50    <.0001
+                              SAFE_RANK         1      35562     10612      3.35    0.0013
+
